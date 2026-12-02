@@ -22,4 +22,13 @@ argument-hint: "[nome argomento, opzionale]"
    `Ultimo salvataggio: AAAA-MM-GG HH:MM`.
 4. Se non c'è nessuna sessione di tutoring in corso in questa conversazione, dillo e
    non scrivere nessun file.
-5. Conferma con una riga: il file salvato e la percentuale complessiva.
+5. Carica il salvataggio su GitHub, così è disponibile dagli altri dispositivi:
+   - `git pull --rebase` per prendere prima eventuali modifiche fatte altrove;
+   - `git add -A`, poi `git commit -m "Progressi <argomento>: <percentuale>%"`
+     (se non c'è niente da committare, salta il commit);
+   - `git push`.
+   Se un passaggio fallisce (nessuna connessione, login GitHub scaduto, conflitti),
+   non forzare niente (niente `--force`, niente reset): il file locale resta salvato,
+   spiega in una riga cosa è andato storto e cosa deve fare l'utente.
+6. Conferma con una riga: il file salvato, la percentuale complessiva e se il
+   caricamento su GitHub è riuscito.

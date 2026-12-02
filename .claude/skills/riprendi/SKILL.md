@@ -7,6 +7,9 @@ argument-hint: "[nome argomento, opzionale]"
 
 # Riprendi il percorso
 
+0. Prima di tutto esegui `git pull --rebase`, per avere i progressi salvati da altri
+   dispositivi. Se fallisce (nessuna connessione, login scaduto), dillo in una riga e
+   continua con i file locali.
 1. Guarda i file `.md` dentro `progressi/`.
    - Nessun file: dillo e suggerisci di iniziare con "teach me <argomento>". Fermati.
    - È stato passato un argomento ($ARGUMENTS): apri il file che corrisponde meglio.
