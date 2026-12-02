@@ -1,0 +1,55 @@
+# Stato tutor — Trading azionario
+
+Ultimo aggiornamento: 2026-12-02 (sessione 1)
+
+## Mappa competenze
+
+```
+Topic: Trading azionario                     overall: ████░░░░░░ 40%
+--------------------------------------------------------------------
+1. Prezzo, bid/ask, spread     [██████░░░░]  3/5
+2. Tipi di ordine              [██████░░░░]  3/5
+3. Costi e attriti             [██████░░░░]  3/5
+4. Position sizing e stop      [██████░░░░]  3/5   (in attesa di ripasso)
+5. Rischio/rendimento, divers. [██░░░░░░░░]  1/5
+6. Analisi fondamentale        [██░░░░░░░░]  1/5
+7. Analisi tecnica             [░░░░░░░░░░]  0/5
+8. Mentalità e bias            [██░░░░░░░░]  1/5
+--------------------------------------------------------------------
+```
+
+## Già coperto
+- Spread bid/ask: compri all'ask, vendi al bid (perdita immediata).
+- Ordine limite (buy/sell limit). Sell limit sotto il prezzo attuale = esecuzione immediata.
+- Stop semplice = garantisce uscita, non prezzo. Stop-limit = garantisce prezzo, non uscita.
+- Position sizing: size = rischio max / (entrata - stop), arrotondare per difetto.
+- Gap: salta qualsiasi stop; contro il gap si riduce la size (o si esce), stringere lo stop non serve.
+- Commissioni fisse: peso enorme su operazioni piccole (10€ su 200€ = 5%; su 1950€ investiti serve +5,13%).
+- Base delle percentuali = valore di partenza; -50% richiede +100%.
+- Tasse IT: 26% plusvalenze; compensazione nello stesso periodo d'imposta (anno solare);
+  minusvalenze riportabili 4 anni; tax-loss harvesting; guadagni da ETF e dividendi =
+  redditi di capitale, NON compensabili con le minusvalenze.
+
+- Priorità prezzo-tempo nel book. Ordine limite: toccare il prezzo NON garantisce
+  l'esecuzione; certezza solo con scambi oltre il limite (49,99 per buy limit a 50,
+  60,01 per sell limit a 60). Scadenza ordini: giornaliero vs GTC.
+
+## Misconcezioni / note
+- Confonde ancora ordine limite e stop ("si esegue al primo prezzo disponibile"):
+  il limite resta in coda nel book, non "scatta". Ri-verificare.
+- Pensava che uno scambio fosse "eseguire prima il buy o prima il sell": uno scambio
+  è l'incontro di compratore e venditore. Ri-verificare.
+- Sul sell limit a 60 è arrivato a "60,01" solo con una domanda guidata: serve un
+  richiamo spontaneo prima di alzare il livello dell'argomento 2.
+- Confondeva "frazioni di azione" con il regime fiscale (amministrato/dichiarativo): corretto.
+- Ha confuso take profit / sell stop con l'ordine che garantisce il prezzo (poi arrivato a sell limit).
+- Pensava che stringere lo stop riducesse il rischio di gap: corretto.
+- Tende a fermarsi a metà delle domande in due parti e a saltare i calcoli numerici: chiedere sempre i numeri.
+- Si stanca con le domande lunghe: formulare in modo breve.
+- Stile: il tutor decide il programma, lo studente non sceglie. Gli piace il "punteggio" (2-1 per lui).
+
+## Da fare
+- Ripasso senza preavviso: limite vs stop (differenza di meccanismo), formula della size,
+  -50% => +100%, ETF non compensano le minusvalenze.
+- Ancora da coprire nel 3: imposta di bollo 0,2%, Tobin tax, costo del cambio valuta.
+- Poi: argomento 5 (rischio/diversificazione), 6 (analisi fondamentale, P/E da zero), 7, 8.

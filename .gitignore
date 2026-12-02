@@ -1,0 +1,6 @@
+# Impostazioni locali di Claude Code (possono contenere permessi/dati personali)
+.claude/settings.local.json
+# File di sistema
+Thumbs.db
+desktop.ini
+.DS_Store
