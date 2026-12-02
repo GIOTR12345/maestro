@@ -18,6 +18,8 @@ Progetto per imparare a fare trading e investire in azioni, separato da "claude 
 
 - Rispondere in italiano.
 - Durante le sessioni del tutor, salvare lo stato ("save state") in `progressi/` per riprendere.
+- Nel tutoring decide il maestro: non chiedere all'utente da quale argomento partire,
+  scegli il percorso e procedi.
 
 ## Comandi del progetto
 
