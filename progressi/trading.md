@@ -5,14 +5,14 @@ Ultimo aggiornamento: 2026-12-03 (sessione 2)
 ## Mappa competenze
 
 ```
-Topic: Trading azionario                     overall: ████▌░░░░░ 45%
+Topic: Trading azionario                     overall: ████▊░░░░░ 48%
 --------------------------------------------------------------------
 1. Prezzo, bid/ask, spread     [██████░░░░]  3/5
 2. Tipi di ordine              [████░░░░░░]  2/5   (ripasso fallito, da ritestare)
 3. Costi e attriti             [████████░░]  4/5
 4. Position sizing e stop      [████████░░]  4/5
 5. Rischio/rendimento, divers. [████░░░░░░]  2/5
-6. Analisi fondamentale        [████░░░░░░]  2/5
+6. Analisi fondamentale        [██████░░░░]  3/5
 7. Analisi tecnica             [░░░░░░░░░░]  0/5
 8. Mentalità e bias            [██░░░░░░░░]  1/5
 --------------------------------------------------------------------
@@ -55,6 +55,11 @@ Topic: Trading azionario                     overall: ████▌░░░�
   P/E basso = spesso il mercato si aspetta utili in calo (value trap). C vs D con P/E 10:
   conta la direzione attesa degli utili (C 8,3 vs D 14,3). Concetto "perché il prezzo è basso"
   arrivato solo con spiegazione diretta -> ritestare.
+- Sessione 3: ripasso P/E 5 -> prima domanda = aspettativa utili futuri (con piccolo aiuto);
+  P/E 5 con utile dimezzato = 10 (divisione <1 fatta da solo). Ricavi, utile = ricavi - costi,
+  margine (100/90 -> 10%; 120/115 -> ~4,2%). "Ricavi record +20%" ma utile dimezzato -> conta
+  l'utile. Cara/economica = P/E (anni per rientrare), non prezzo in euro: X 50€ P/E 10 è più
+  cara di Y 500€ P/E 5 (risposto bene, con l'analogia dell'appartamento in affitto).
 
 ## Misconcezioni / note
 - Confonde ancora ordine limite e stop ("si esegue al primo prezzo disponibile"):
@@ -66,7 +71,8 @@ Topic: Trading azionario                     overall: ████▌░░░�
 - Confondeva "frazioni di azione" con il regime fiscale (amministrato/dichiarativo): corretto.
 - Ha confuso take profit / sell stop con l'ordine che garantisce il prezzo (poi arrivato a sell limit).
 - Pensava che stringere lo stop riducesse il rischio di gap: corretto.
-- Tende a fermarsi a metà delle domande in due parti e a saltare i calcoli numerici: chiedere sempre i numeri.
+- Tende a fermarsi a metà delle domande in due parti e a saltare i calcoli numerici: chiedere i numeri,
+  MA non insistere sulle approssimazioni a occhio se il concetto è giusto (lo infastidisce): dare il valore esatto e andare avanti.
 - Si stanca con le domande lunghe: formulare in modo breve.
 - Definire bene i termini ambigui nelle domande (es. "operazione" = ogni ordine eseguito): gli fanno sbagliare.
 - Porta esempi di attualità (es. midterm USA, crolli titoli chip) non verificati: non confermarli,
@@ -84,6 +90,7 @@ Topic: Trading azionario                     overall: ████▌░░░�
 - Ripasso: correlazione (senza aiuto) per portare il 5 a 3/5; "buona azienda vs azione
   conveniente".
 - Ripasso P/E senza aiuto: perché un P/E basso può essere una trappola (causa, non calcolo).
-- Prossimo nel 6: da dove vengono gli utili (ricavi, margini), P/E forward vs trailing,
+- Ripasso: cara/economica = P/E non prezzo in euro (senza aiuto).
+- Prossimo nel 6: P/E forward vs trailing, perché il margine scende (costi, investimenti),
   confronto P/E tra settori diversi. Poi rischio/rendimento atteso nel 5.
 - Poi: argomento 5 (rischio/diversificazione), 6 (analisi fondamentale, P/E da zero), 7, 8.
