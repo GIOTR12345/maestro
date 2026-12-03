@@ -1,6 +1,6 @@
 # Stato tutor — Trading azionario
 
-Ultimo aggiornamento: 2026-12-02 (sessione 1)
+Ultimo aggiornamento: 2026-12-03 (sessione 2)
 
 ## Mappa competenze
 
@@ -8,9 +8,9 @@ Ultimo aggiornamento: 2026-12-02 (sessione 1)
 Topic: Trading azionario                     overall: ████░░░░░░ 40%
 --------------------------------------------------------------------
 1. Prezzo, bid/ask, spread     [██████░░░░]  3/5
-2. Tipi di ordine              [██████░░░░]  3/5
-3. Costi e attriti             [██████░░░░]  3/5
-4. Position sizing e stop      [██████░░░░]  3/5   (in attesa di ripasso)
+2. Tipi di ordine              [████░░░░░░]  2/5   (ripasso fallito, da ritestare)
+3. Costi e attriti             [████████░░]  4/5
+4. Position sizing e stop      [████████░░]  4/5
 5. Rischio/rendimento, divers. [██░░░░░░░░]  1/5
 6. Analisi fondamentale        [██░░░░░░░░]  1/5
 7. Analisi tecnica             [░░░░░░░░░░]  0/5
@@ -34,6 +34,13 @@ Topic: Trading azionario                     overall: ████░░░░�
   l'esecuzione; certezza solo con scambi oltre il limite (49,99 per buy limit a 50,
   60,01 per sell limit a 60). Scadenza ordini: giornaliero vs GTC.
 
+- Sessione 2: buy limit = prezzo massimo, si esegue appena il prezzo ci arriva (a 50, non 49).
+  Sell stop = scatta e diventa ordine a mercato (gap a 45: perdita 7 invece di 4 per azione).
+  Stop-limit = garantisce prezzo, non uscita. Size 1% di 10.000 con stop 4 = 25 azioni; con gap = 1,75%.
+- Bollo 0,2% annuo (costo proporzionale, stessa % per ogni conto) vs commissioni fisse.
+  Tobin tax 0,1% solo su acquisti di azioni italiane. Cambio valuta pagato in entrata e uscita.
+  Round trip Eni 5.000: 10+10+5 = 25 = +0,5% per pareggiare.
+
 ## Misconcezioni / note
 - Confonde ancora ordine limite e stop ("si esegue al primo prezzo disponibile"):
   il limite resta in coda nel book, non "scatta". Ri-verificare.
@@ -46,10 +53,10 @@ Topic: Trading azionario                     overall: ████░░░░�
 - Pensava che stringere lo stop riducesse il rischio di gap: corretto.
 - Tende a fermarsi a metà delle domande in due parti e a saltare i calcoli numerici: chiedere sempre i numeri.
 - Si stanca con le domande lunghe: formulare in modo breve.
-- Stile: il tutor decide il programma, lo studente non sceglie. Gli piace il "punteggio" (2-1 per lui).
+- Definire bene i termini ambigui nelle domande (es. "operazione" = ogni ordine eseguito): gli fanno sbagliare.
+- Stile: il tutor decide il programma, lo studente non sceglie. NIENTE punteggio: non vuole sfide, vuole imparare.
 
 ## Da fare
-- Ripasso senza preavviso: limite vs stop (differenza di meccanismo), formula della size,
-  -50% => +100%, ETF non compensano le minusvalenze.
-- Ancora da coprire nel 3: imposta di bollo 0,2%, Tobin tax, costo del cambio valuta.
-- Poi: argomento 5 (rischio/diversificazione), 6 (analisi fondamentale, P/E da zero), 7, 8.
+- Ripasso senza preavviso: limite vs stop vs stop-limit (sessione 2 serviva molto aiuto:
+  non ricordava i nomi), -50% => +100%, ETF non compensano le minusvalenze, fisso vs proporzionale.
+- Prossimo: argomento 5 (rischio/diversificazione), 6 (analisi fondamentale, P/E da zero), 7, 8.
