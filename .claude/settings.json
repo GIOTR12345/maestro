@@ -10,5 +10,43 @@
   "enabledPlugins": {
     "financial-analysis@claude-for-financial-services": true,
     "equity-research@claude-for-financial-services": true
-  }
+  },
+  "deniedMcpServers": [
+    {
+      "serverUrl": "https://mcp.daloopa.com/server/mcp"
+    },
+    {
+      "serverUrl": "https://mcp.morningstar.com/mcp"
+    },
+    {
+      "serverUrl": "https://kfinance.kensho.com/integrations/mcp"
+    },
+    {
+      "serverUrl": "https://mcp.factset.com/mcp"
+    },
+    {
+      "serverUrl": "https://api.moodys.com/genai-ready-data/m1/mcp"
+    },
+    {
+      "serverUrl": "https://vast-mcp.blueskyapi.com/mtnewswires"
+    },
+    {
+      "serverUrl": "https://mcp-pub.aiera.com"
+    },
+    {
+      "serverUrl": "https://api.analytics.lseg.com/lfa/mcp"
+    },
+    {
+      "serverUrl": "https://premium.mcp.pitchbook.com/mcp"
+    },
+    {
+      "serverUrl": "https://ai.chronograph.pe/mcp"
+    },
+    {
+      "serverUrl": "https://mcp-server.egnyte.com/mcp"
+    },
+    {
+      "serverUrl": "https://mcp.box.com"
+    }
+  ]
 }

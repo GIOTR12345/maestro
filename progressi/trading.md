@@ -5,13 +5,13 @@ Ultimo aggiornamento: 2026-12-03 (sessione 2)
 ## Mappa competenze
 
 ```
-Topic: Trading azionario                     overall: ████░░░░░░ 40%
+Topic: Trading azionario                     overall: ████░░░░░░ 43%
 --------------------------------------------------------------------
 1. Prezzo, bid/ask, spread     [██████░░░░]  3/5
 2. Tipi di ordine              [████░░░░░░]  2/5   (ripasso fallito, da ritestare)
 3. Costi e attriti             [████████░░]  4/5
 4. Position sizing e stop      [████████░░]  4/5
-5. Rischio/rendimento, divers. [██░░░░░░░░]  1/5
+5. Rischio/rendimento, divers. [████░░░░░░]  2/5
 6. Analisi fondamentale        [██░░░░░░░░]  1/5
 7. Analisi tecnica             [░░░░░░░░░░]  0/5
 8. Mentalità e bias            [██░░░░░░░░]  1/5
@@ -40,6 +40,14 @@ Topic: Trading azionario                     overall: ████░░░░�
 - Bollo 0,2% annuo (costo proporzionale, stessa % per ogni conto) vs commissioni fisse.
   Tobin tax 0,1% solo su acquisti di azioni italiane. Cambio valuta pagato in entrata e uscita.
   Round trip Eni 5.000: 10+10+5 = 25 = +0,5% per pareggiare.
+- Diversificazione: si diversifica perché NON si sa chi andrà male. Correlazione: 10 banche
+  italiane = una scommessa sola (BCE). Ha applicato da solo: AI/energia/utility/datacenter/software
+  = un'unica scommessa AI. SPY: diversificato per settore, non per paese (l'ha notato lui).
+- Sua strategia: core-satellite (ETF SPY a lungo termine + azioni a breve, size piccola) e
+  momentum (entra nei settori MENTRE battono SPY, esce con stop loss).
+- Prezzo vs aspettative: crescita 20% con attese 30% = delusione. Azienda buona != azione
+  conveniente: conta il prezzo pagato. Caso A (attese altissime) vs B (attese nulle): ha spiegato
+  bene perché B sorprende più facilmente. Ci è arrivato dopo spiegazione diretta -> ritestare.
 
 ## Misconcezioni / note
 - Confonde ancora ordine limite e stop ("si esegue al primo prezzo disponibile"):
@@ -54,9 +62,16 @@ Topic: Trading azionario                     overall: ████░░░░�
 - Tende a fermarsi a metà delle domande in due parti e a saltare i calcoli numerici: chiedere sempre i numeri.
 - Si stanca con le domande lunghe: formulare in modo breve.
 - Definire bene i termini ambigui nelle domande (es. "operazione" = ogni ordine eseguito): gli fanno sbagliare.
+- Porta esempi di attualità (es. midterm USA, crolli titoli chip) non verificati: non confermarli,
+  ragionare sul meccanismo.
+- Tende ad attribuire tutto alle "emozioni del mercato": distinguere da prezzo/aspettative.
 - Stile: il tutor decide il programma, lo studente non sceglie. NIENTE punteggio: non vuole sfide, vuole imparare.
 
 ## Da fare
 - Ripasso senza preavviso: limite vs stop vs stop-limit (sessione 2 serviva molto aiuto:
   non ricordava i nomi), -50% => +100%, ETF non compensano le minusvalenze, fisso vs proporzionale.
-- Prossimo: argomento 5 (rischio/diversificazione), 6 (analisi fondamentale, P/E da zero), 7, 8.
+- Ripasso: correlazione (senza aiuto) per portare il 5 a 3/5; "buona azienda vs azione
+  conveniente".
+- Prossimo: argomento 6 partendo dal P/E come misura di quanto ottimismo è già nel prezzo
+  (ponte naturale da A vs B). Poi rischio/rendimento atteso nel 5.
+- Poi: argomento 5 (rischio/diversificazione), 6 (analisi fondamentale, P/E da zero), 7, 8.
