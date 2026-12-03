@@ -5,14 +5,14 @@ Ultimo aggiornamento: 2026-12-03 (sessione 2)
 ## Mappa competenze
 
 ```
-Topic: Trading azionario                     overall: ████░░░░░░ 43%
+Topic: Trading azionario                     overall: ████▌░░░░░ 45%
 --------------------------------------------------------------------
 1. Prezzo, bid/ask, spread     [██████░░░░]  3/5
 2. Tipi di ordine              [████░░░░░░]  2/5   (ripasso fallito, da ritestare)
 3. Costi e attriti             [████████░░]  4/5
 4. Position sizing e stop      [████████░░]  4/5
 5. Rischio/rendimento, divers. [████░░░░░░]  2/5
-6. Analisi fondamentale        [██░░░░░░░░]  1/5
+6. Analisi fondamentale        [████░░░░░░]  2/5
 7. Analisi tecnica             [░░░░░░░░░░]  0/5
 8. Mentalità e bias            [██░░░░░░░░]  1/5
 --------------------------------------------------------------------
@@ -49,6 +49,13 @@ Topic: Trading azionario                     overall: ████░░░░�
   conveniente: conta il prezzo pagato. Caso A (attese altissime) vs B (attese nulle): ha spiegato
   bene perché B sorprende più facilmente. Ci è arrivato dopo spiegazione diretta -> ritestare.
 
+- P/E = prezzo / utile per azione = anni di utili attuali che paghi (40/2 = 20 anni).
+  P/E alto = scommessa che gli UTILI crescano (prezzo fermo, utile 1->2->4: P/E 80->40->20);
+  se gli utili non crescono il prezzo rischia di scendere (l'ha spiegato bene con parole sue).
+  P/E basso = spesso il mercato si aspetta utili in calo (value trap). C vs D con P/E 10:
+  conta la direzione attesa degli utili (C 8,3 vs D 14,3). Concetto "perché il prezzo è basso"
+  arrivato solo con spiegazione diretta -> ritestare.
+
 ## Misconcezioni / note
 - Confonde ancora ordine limite e stop ("si esegue al primo prezzo disponibile"):
   il limite resta in coda nel book, non "scatta". Ri-verificare.
@@ -65,6 +72,10 @@ Topic: Trading azionario                     overall: ████░░░░�
 - Porta esempi di attualità (es. midterm USA, crolli titoli chip) non verificati: non confermarli,
   ragionare sul meccanismo.
 - Tende ad attribuire tutto alle "emozioni del mercato": distinguere da prezzo/aspettative.
+- Divisioni per numeri < 1 (8/0,5; 10/0,7): sbaglia sistematicamente (moltiplica o rimpicciolisce).
+  Ricordare: dividere per un numero più piccolo di 1 fa salire il risultato. La calcolatrice va bene.
+- Quando un esempio è di qualche messaggio prima, ripeterne i dati: non ricorda "caso B" ecc.
+  Le percentuali tradurle in euro.
 - Stile: il tutor decide il programma, lo studente non sceglie. NIENTE punteggio: non vuole sfide, vuole imparare.
 
 ## Da fare
@@ -72,6 +83,7 @@ Topic: Trading azionario                     overall: ████░░░░�
   non ricordava i nomi), -50% => +100%, ETF non compensano le minusvalenze, fisso vs proporzionale.
 - Ripasso: correlazione (senza aiuto) per portare il 5 a 3/5; "buona azienda vs azione
   conveniente".
-- Prossimo: argomento 6 partendo dal P/E come misura di quanto ottimismo è già nel prezzo
-  (ponte naturale da A vs B). Poi rischio/rendimento atteso nel 5.
+- Ripasso P/E senza aiuto: perché un P/E basso può essere una trappola (causa, non calcolo).
+- Prossimo nel 6: da dove vengono gli utili (ricavi, margini), P/E forward vs trailing,
+  confronto P/E tra settori diversi. Poi rischio/rendimento atteso nel 5.
 - Poi: argomento 5 (rischio/diversificazione), 6 (analisi fondamentale, P/E da zero), 7, 8.
