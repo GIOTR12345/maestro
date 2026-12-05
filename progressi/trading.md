@@ -93,7 +93,16 @@ Topic: Trading azionario                     overall: █████▋░░�
 
   Limiti AT: notizia serale (utili dimezzati) -> gap a 38, supporto 45 e stop 44,33 saltati ("escono tutti a 38", ok).
   Ricordato da solo: prima degli earnings uscire (non ha citato "ridurre la size": ricordarglielo).
-  Prossimo nel 7: resistenze, volumi, medie mobili; poi limiti/evidenze dell'AT. Poi argomento 8 (bias).
+  Prossimo nel 7: evidenze/limiti dell'AT (ritestare). Argomento 8 iniziato a fine sessione 5.
+
+- Sessione 5 (cont.): resistenze: prima "chi shorta", poi da solo ha descritto il venditore che vuole
+  tornare in pari = AVVERSIONE ALLE PERDITE (detta da lui, con parole sue: ottimo per arg. 8).
+  Ruolo inverso resistenza->supporto (sa la regola); perché: venditori esauriti + chi ha perso la salita compra.
+  Falsa rottura. Volumi: rottura con 3x volume più credibile (ok, usa POC); corretto "più compratori"
+  -> ogni scambio ha compratore e venditore; volume = partecipazione, direzione = chi è più aggressivo.
+  Medie mobili: conosceva nomi/periodi (usa SMA10, EMA20, EMA30 nello swing) ma non il calcolo;
+  SMA5 10..14 = 12 ok; con 15 ha fatto 12,5 (6 numeri) -> corretto 13: "mobile" = finestra che scorre.
+  EMA più veloce (peso ai recenti) ok; trade-off velocità vs falsi segnali (cita ATR%) ok.
 
 ## Misconcezioni / note
 - Confonde ancora ordine limite e stop ("si esegue al primo prezzo disponibile"):
