@@ -91,6 +91,10 @@ Topic: Trading azionario                     overall: █████▋░░�
   Supporto = concentrazione di domanda; rottura veloce = stop che diventano vendite a mercato (detto lui).
   Stop troppo stretto (46 sopra supporto 45): capisce il whipsaw.
 
+  Limiti AT: notizia serale (utili dimezzati) -> gap a 38, supporto 45 e stop 44,33 saltati ("escono tutti a 38", ok).
+  Ricordato da solo: prima degli earnings uscire (non ha citato "ridurre la size": ricordarglielo).
+  Prossimo nel 7: resistenze, volumi, medie mobili; poi limiti/evidenze dell'AT. Poi argomento 8 (bias).
+
 ## Misconcezioni / note
 - Confonde ancora ordine limite e stop ("si esegue al primo prezzo disponibile"):
   il limite resta in coda nel book, non "scatta". Ri-verificare.
