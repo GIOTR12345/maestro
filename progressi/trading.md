@@ -5,7 +5,7 @@ Ultimo aggiornamento: 2026-12-05 (sessione 5)
 ## Mappa competenze
 
 ```
-Topic: Trading azionario                     overall: █████▋░░░░ 58%
+Topic: Trading azionario                     overall: ██████▏░░░ 63%
 --------------------------------------------------------------------
 1. Prezzo, bid/ask, spread     [██████░░░░]  3/5
 2. Tipi di ordine              [████░░░░░░]  2/5   (ripasso fallito, da ritestare)
@@ -14,7 +14,7 @@ Topic: Trading azionario                     overall: █████▋░░�
 5. Rischio/rendimento, divers. [██████░░░░]  3/5
 6. Analisi fondamentale        [██████░░░░]  3/5
 7. Analisi tecnica             [██████░░░░]  3/5   (provvisorio)
-8. Mentalità e bias            [██░░░░░░░░]  1/5
+8. Mentalità e bias            [██████░░░░]  3/5   (provvisorio)
 --------------------------------------------------------------------
 ```
 
@@ -103,6 +103,14 @@ Topic: Trading azionario                     overall: █████▋░░�
   Medie mobili: conosceva nomi/periodi (usa SMA10, EMA20, EMA30 nello swing) ma non il calcolo;
   SMA5 10..14 = 12 ok; con 15 ha fatto 12,5 (6 numeri) -> corretto 13: "mobile" = finestra che scorre.
   EMA più veloce (peso ai recenti) ok; trade-off velocità vs falsi segnali (cita ATR%) ok.
+
+- ARGOMENTO 8: X +15% / Y -15% vicino stop, serve liquidità -> ha scelto A (vendi X, tieni Y) =
+  EFFETTO DISPOSIZIONE, con motivazioni "profitto certo / perdita certa". Pensava che la perdita
+  esista solo se vendi ("nella posizione ho 1000") -> con domande: "sono persi". Test "la ricompreresti oggi?"
+  applicato bene con criteri tecnici (supporto, volumi, DMI <20-25, compra solo su ripartenza dopo pullback).
+  Da ritestare: effetto disposizione senza aiuto.
+  Ha detto che personalmente prenderebbe un PRESTITO / CREDIT LOMBARD per non chiudere le posizioni:
+  affrontare la leva (rischio margin call, perdite amplificate) — domanda aperta a fine sessione 5.
 
 ## Misconcezioni / note
 - Confonde ancora ordine limite e stop ("si esegue al primo prezzo disponibile"):
