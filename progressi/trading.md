@@ -5,13 +5,13 @@ Ultimo aggiornamento: 2026-12-05 (sessione 4)
 ## Mappa competenze
 
 ```
-Topic: Trading azionario                     overall: ████▊░░░░░ 48%
+Topic: Trading azionario                     overall: █████░░░░░ 50%
 --------------------------------------------------------------------
 1. Prezzo, bid/ask, spread     [██████░░░░]  3/5
 2. Tipi di ordine              [████░░░░░░]  2/5   (ripasso fallito, da ritestare)
 3. Costi e attriti             [████████░░]  4/5
 4. Position sizing e stop      [████████░░]  4/5
-5. Rischio/rendimento, divers. [████░░░░░░]  2/5
+5. Rischio/rendimento, divers. [██████░░░░]  3/5
 6. Analisi fondamentale        [██████░░░░]  3/5
 7. Analisi tecnica             [░░░░░░░░░░]  0/5
 8. Mentalità e bias            [██░░░░░░░░]  1/5
@@ -67,6 +67,14 @@ Topic: Trading azionario                     overall: ████▊░░░�
   Affidabilità: trailing = fatto, forward = previsione (arrivato con tabella). Utile reale 2,40 su 60 -> P/E 25 (ok).
   P/E tra settori: invertito di nuovo (software = "meno crescita"); spiegato con appartamento + metro.
   Ritest: software P/E 35 vs 60 stessa crescita -> 60 aspettative più difficili, rischia di più (ok).
+
+- Sessione 4 (cont.): margine 20/120 = 16,7% (ok). Costi subiti (materie prime) vs investimento
+  (ingegneri): distinto bene. Verifica investimento = ricavi accelerano e margine risale in 2-3 trimestri.
+  Ripasso correlazione (5 banche IT) OK SENZA AIUTO -> argomento 5 a 3/5.
+  Rendimento atteso: moneta +30/-20 = media +5% (media calcolata da me: evita i conti, ok calcolatrice).
+  Due anni testa+croce = 1.040 vs A 3% = 1.060,90 (ok). Volatilità "mangia" il rendimento: prima ha detto
+  "la perdita colpisce capitale più grande", poi "la % di perdita pesa più della crescita" -> spiegato:
+  dopo -20% serve +25%, l'ordine non conta (1000->800->1040). Ritestare con un caso nuovo.
 
 ## Misconcezioni / note
 - Confonde ancora ordine limite e stop ("si esegue al primo prezzo disponibile"):
