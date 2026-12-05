@@ -110,7 +110,9 @@ Topic: Trading azionario                     overall: ██████▏░�
   applicato bene con criteri tecnici (supporto, volumi, DMI <20-25, compra solo su ripartenza dopo pullback).
   Da ritestare: effetto disposizione senza aiuto.
   Ha detto che personalmente prenderebbe un PRESTITO / CREDIT LOMBARD per non chiudere le posizioni:
-  affrontare la leva (rischio margin call, perdite amplificate) — domanda aperta a fine sessione 5.
+  Leva: sa cos'è la margin call, ma contava i 5k prestati come patrimonio suo (10k+5k "12k") e diceva
+  "tasse basse" per tasso d'interesse. Con tabella: patrimonio 5k -> 2k (-60% con mercato -30%) ok.
+  Confronto: vendere 5k di azioni -> 5k -> 3,5k (-30%). Ritestare leva senza tabella.
 
 ## Misconcezioni / note
 - Confonde ancora ordine limite e stop ("si esegue al primo prezzo disponibile"):
