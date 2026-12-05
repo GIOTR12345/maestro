@@ -76,6 +76,10 @@ Topic: Trading azionario                     overall: █████░░░�
   "la perdita colpisce capitale più grande", poi "la % di perdita pesa più della crescita" -> spiegato:
   dopo -20% serve +25%, l'ordine non conta (1000->800->1040). Ritestare con un caso nuovo.
 
+  Volatilità con stessa media 8%: sceglie giusto (il meno volatile) ma con motivazioni sbagliate:
+  "non perde", poi "rapporto guadagno/perdita 18/2=9 vs 40/24". Spiegato: conta l'AMPIEZZA delle
+  oscillazioni a parità di media (volatility drag). Ritestare: deve dirlo da solo.
+
 ## Misconcezioni / note
 - Confonde ancora ordine limite e stop ("si esegue al primo prezzo disponibile"):
   il limite resta in coda nel book, non "scatta". Ri-verificare.
