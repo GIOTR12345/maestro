@@ -1,11 +1,11 @@
 # Stato tutor — Trading azionario
 
-Ultimo aggiornamento: 2026-12-05 (sessione 4)
+Ultimo aggiornamento: 2026-12-05 (sessione 5)
 
 ## Mappa competenze
 
 ```
-Topic: Trading azionario                     overall: █████░░░░░ 50%
+Topic: Trading azionario                     overall: █████▋░░░░ 58%
 --------------------------------------------------------------------
 1. Prezzo, bid/ask, spread     [██████░░░░]  3/5
 2. Tipi di ordine              [████░░░░░░]  2/5   (ripasso fallito, da ritestare)
@@ -13,7 +13,7 @@ Topic: Trading azionario                     overall: █████░░░�
 4. Position sizing e stop      [████████░░]  4/5
 5. Rischio/rendimento, divers. [██████░░░░]  3/5
 6. Analisi fondamentale        [██████░░░░]  3/5
-7. Analisi tecnica             [░░░░░░░░░░]  0/5
+7. Analisi tecnica             [██████░░░░]  3/5   (provvisorio)
 8. Mentalità e bias            [██░░░░░░░░]  1/5
 --------------------------------------------------------------------
 ```
@@ -79,6 +79,17 @@ Topic: Trading azionario                     overall: █████░░░�
   Volatilità con stessa media 8%: sceglie giusto (il meno volatile) ma con motivazioni sbagliate:
   "non perde", poi "rapporto guadagno/perdita 18/2=9 vs 40/24". Spiegato: conta l'AMPIEZZA delle
   oscillazioni a parità di media (volatility drag). Ritestare: deve dirlo da solo.
+
+- Sessione 5: volatilità -> Alfa (+25/-13) vs Beta: ha usato ancora il "rapporto guadagno/perdita"
+  (con media fissa e 2 esiti è equivalente all'ampiezza, non sbagliato); con aiuto ha fatto il conto
+  del recupero (870 -> +14,9%, 960 -> +4,2%). Ancora da dire da solo il PERCHÉ (recupero).
+  RIPASSO P/E OK SENZA AIUTO (P/E 28 = deve crescere molto, 9 = si aspettano meno). Prima volta: riverificare 1 volta.
+  ARGOMENTO 7 iniziato: trend = massimi/minimi crescenti (da solo); rottura minimo = trend rotto,
+  ribassista solo con massimo decrescente + nuovo minimo (sa la teoria di Dow, va spinto ad applicarla ai numeri).
+  Integrato da solo: stop sotto il minimo con margine, size 100/8 = 12, 100/7 = 14 (argomento 4 solido).
+  Credenza "mani forti/caccia agli stop": ridimensionata (cluster di stop su livelli ovvi). Dice "book maker" = market maker.
+  Supporto = concentrazione di domanda; rottura veloce = stop che diventano vendite a mercato (detto lui).
+  Stop troppo stretto (46 sopra supporto 45): capisce il whipsaw.
 
 ## Misconcezioni / note
 - Confonde ancora ordine limite e stop ("si esegue al primo prezzo disponibile"):
