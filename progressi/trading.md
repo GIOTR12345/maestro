@@ -1,6 +1,6 @@
 # Stato tutor — Trading azionario
 
-Ultimo aggiornamento: 2026-12-03 (sessione 2)
+Ultimo aggiornamento: 2026-12-05 (sessione 4)
 
 ## Mappa competenze
 
@@ -61,6 +61,13 @@ Topic: Trading azionario                     overall: ████▊░░░�
   l'utile. Cara/economica = P/E (anni per rientrare), non prezzo in euro: X 50€ P/E 10 è più
   cara di Y 500€ P/E 5 (risposto bene, con l'analogia dell'appartamento in affitto).
 
+- Sessione 4: ripasso "P/E basso" FALLITO di nuovo (prima ha detto "prospettive maggiori");
+  arrivato a "utili in calo" solo con 2 domande guidate. Value trap con numeri: 40/10=4 -> utile 2 -> P/E 20 (ok).
+  P/E trailing (utili passati, fatto) vs forward (stima analisti): trailing 30 / forward 15 = utili attesi x2 (ok da solo).
+  Affidabilità: trailing = fatto, forward = previsione (arrivato con tabella). Utile reale 2,40 su 60 -> P/E 25 (ok).
+  P/E tra settori: invertito di nuovo (software = "meno crescita"); spiegato con appartamento + metro.
+  Ritest: software P/E 35 vs 60 stessa crescita -> 60 aspettative più difficili, rischia di più (ok).
+
 ## Misconcezioni / note
 - Confonde ancora ordine limite e stop ("si esegue al primo prezzo disponibile"):
   il limite resta in coda nel book, non "scatta". Ri-verificare.
@@ -89,7 +96,8 @@ Topic: Trading azionario                     overall: ████▊░░░�
   non ricordava i nomi), -50% => +100%, ETF non compensano le minusvalenze, fisso vs proporzionale.
 - Ripasso: correlazione (senza aiuto) per portare il 5 a 3/5; "buona azienda vs azione
   conveniente".
-- Ripasso P/E senza aiuto: perché un P/E basso può essere una trappola (causa, non calcolo).
+- Ripasso P/E senza aiuto: perché un P/E basso può essere una trappola (causa, non calcolo). FALLITO 2 volte:
+  tende a INVERTIRE P/E alto/basso <-> crescita attesa. Ritestare in ogni sessione finché lo dice da solo.
 - Ripasso: cara/economica = P/E non prezzo in euro (senza aiuto).
 - Prossimo nel 6: P/E forward vs trailing, perché il margine scende (costi, investimenti),
   confronto P/E tra settori diversi. Poi rischio/rendimento atteso nel 5.
