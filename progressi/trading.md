@@ -5,7 +5,7 @@ Ultimo aggiornamento: 2026-12-06 (sessione 6)
 ## Mappa competenze
 
 ```
-Topic: Trading azionario                     overall: ███████▊░░ 78%
+Topic: Trading azionario                     overall: ████████░░ 80%   CORSO BASE COMPLETATO (tutti 4/5)
 --------------------------------------------------------------------
 1. Prezzo, bid/ask, spread     [████████░░]  4/5
 2. Tipi di ordine              [████████░░]  4/5
@@ -14,7 +14,7 @@ Topic: Trading azionario                     overall: ███████▊�
 5. Rischio/rendimento, divers. [████████░░]  4/5
 6. Analisi fondamentale        [████████░░]  4/5
 7. Analisi tecnica             [████████░░]  4/5
-8. Mentalità e bias            [██████░░░░]  3/5   (provvisorio)
+8. Mentalità e bias            [████████░░]  4/5
 --------------------------------------------------------------------
 ```
 
@@ -143,6 +143,19 @@ Topic: Trading azionario                     overall: ███████▊�
   meccanismo giusto AL PRIMO COLPO -> argomento 5 a 4/5.
   Inizio VALUTAZIONE FINALE (sessione 6).
 
+- VALUTAZIONE FINALE (2026-12-06): 9,5/10 -> SUPERATA.
+  1 size 8000/1,5%/24-22,20 = 66 (+ riduzione per gap) ✓ | 2 ETF + zainetto azioni: prima 125€ (compensava),
+  si è corretto da solo -> 520€ ✓ con riserva | 3 stop-limit nel gap non esegue ✓ | 4 trailing 18/forward 36 =
+  utili dimezzati ✓ | 5 trend rotto (2 minimi), stop ~38 ✓ (gli avevo tolto mezzo punto per "inversione":
+  si è arrabbiato, punto restituito: la domanda non chiedeva i massimi) | 6 semiconduttori = non diversificato ✓
+  (non tutti stesso paese) | 7 tenere 35 sperando 45: azione giusta, nome sbagliato ("irresponsabilità")
+  -> effetto disposizione/ancoraggio ½ | 8 leva 15k (9+6), -20% -> 9k -> 6k, -33% ✓ SENZA AIUTO |
+  9 spread 4,00/4,20 = 5%, buy limit 4,05 ✓ | 10 integrato: prima "non compro, earnings vicini" (ok),
+  poi size con commissioni nel budget (22x4+10=98) ✓, P/E 40->20 utili x2, aspettative alte ✓.
+  Punti deboli residui: nomi dei bias (effetto disposizione, ancoraggio); regole fiscali ETF vs azioni.
+  NB stile: tiene molto al punteggio in valutazione e si irrita per i mezzi punti tolti su cose non chieste:
+  valutare SOLO ciò che la domanda chiede; massimo 1 punto per domanda.
+
 ## Misconcezioni / note
 - Confonde ancora ordine limite e stop ("si esegue al primo prezzo disponibile"):
   il limite resta in coda nel book, non "scatta". Ri-verificare.
@@ -167,7 +180,7 @@ Topic: Trading azionario                     overall: ███████▊�
 - Stile: il tutor decide il programma, lo studente non sceglie. NIENTE punteggio: non vuole sfide, vuole imparare.
 
 ## Da fare
-- Portare tutti a 4/5 con ripassi misti. Restano a 3: 5 (volatilità:
-  meccanismo del recupero detto da solo), 8 (leva: patrimonio = attività totali - debiti; sbaglia sia contando il prestito come suo sia togliendolo dai suoi soldi).
-- Ripasso: perdita esiste quando il prezzo scende, non quando vendi; denaro prestato non è patrimonio.
-- Poi: valutazione finale mista (una domanda per argomento + un problema integrato).
+- Corso base completato (obiettivo 4/5 su tutto). Possibili prossimi passi: portare a 5/5 (casi limite +
+  saperlo insegnare), oppure nuovi rami: opzioni, ETF e asset allocation, lettura completa di un bilancio,
+  costruzione di un piano di trading scritto e backtest.
+- Ripasso leggero: nomi dei bias; ETF = redditi di capitale (non compensabili).
