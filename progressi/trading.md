@@ -180,7 +180,10 @@ Topic: Trading azionario                     overall: ████████�
 - Stile: il tutor decide il programma, lo studente non sceglie. NIENTE punteggio: non vuole sfide, vuole imparare.
 
 ## Da fare
-- Corso base completato (obiettivo 4/5 su tutto). Possibili prossimi passi: portare a 5/5 (casi limite +
-  saperlo insegnare), oppure nuovi rami: opzioni, ETF e asset allocation, lettura completa di un bilancio,
-  costruzione di un piano di trading scritto e backtest.
-- Ripasso leggero: nomi dei bias; ETF = redditi di capitale (non compensabili).
+- Corso base completato (obiettivo 4/5 su tutto). PROSSIMA SESSIONE: ramo avanzato "Piano di trading"
+  (regole scritte ingresso/uscita/size per il suo swing: rimbalzo su supporti/medie, SMA10/EMA20/EMA30,
+  DMI, volumi; diario operazioni). Poi "Statistiche del trader" (win rate, R:R, aspettativa, drawdown),
+  poi bilancio completo, asset allocation/ETF, opzioni, macro.
+- Gli ho spiegato: 5/5 = casi limite + saperlo insegnare; nessun corso garantisce profitti; dopo la teoria
+  paper trading / size minime con diario per qualche mese.
+- Ripasso leggero: nomi dei bias (effetto disposizione, ancoraggio); ETF = redditi di capitale (non compensabili).
