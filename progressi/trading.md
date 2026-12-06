@@ -1,18 +1,18 @@
 # Stato tutor — Trading azionario
 
-Ultimo aggiornamento: 2026-12-05 (sessione 5)
+Ultimo aggiornamento: 2026-12-06 (sessione 6)
 
 ## Mappa competenze
 
 ```
-Topic: Trading azionario                     overall: ██████▏░░░ 63%
+Topic: Trading azionario                     overall: ███████░░░ 70%
 --------------------------------------------------------------------
 1. Prezzo, bid/ask, spread     [██████░░░░]  3/5
-2. Tipi di ordine              [████░░░░░░]  2/5   (ripasso fallito, da ritestare)
+2. Tipi di ordine              [████████░░]  4/5
 3. Costi e attriti             [████████░░]  4/5
 4. Position sizing e stop      [████████░░]  4/5
 5. Rischio/rendimento, divers. [██████░░░░]  3/5
-6. Analisi fondamentale        [██████░░░░]  3/5
+6. Analisi fondamentale        [████████░░]  4/5
 7. Analisi tecnica             [██████░░░░]  3/5   (provvisorio)
 8. Mentalità e bias            [██████░░░░]  3/5   (provvisorio)
 --------------------------------------------------------------------
@@ -114,6 +114,15 @@ Topic: Trading azionario                     overall: ██████▏░�
   "tasse basse" per tasso d'interesse. Con tabella: patrimonio 5k -> 2k (-60% con mercato -30%) ok.
   Confronto: vendere 5k di azioni -> 5k -> 3,5k (-30%). Ritestare leva senza tabella.
 
+- Sessione 6 (ripassi misti): ORDINI OK SENZA AIUTO: sell stop sotto 31, sell limit a 38, gap -> 28;
+  tocco a 38 non garantisce, certezza a 38,01 (coda) -> argomento 2 a 4/5.
+  Spread: AIM 2,00/2,10 = ~5% vs Apple ~0,01% (ok); liquidità ok; meccanismo concorrenza arrivato con aiuto
+  (ha detto che il compratore ABBASSA il bid per passare avanti -> corretto: lo alza). Commissioni != spread.
+  P/E: A 45 vs B 12 con +10% -> A rischia (da solo, 2a volta); B: attese utili fermi, +10% sorpresa
+  "dipende dalle stime (+12 delusione, +8 sorpresa)" -> ottimo. Argomento 6 a 4/5.
+  Volatilità: prima ha risposto "TER" (vero ma altro); poi "perdite pesano di più, è matematica";
+  -20% -> +25% ok. Ancora non spontaneo il meccanismo del recupero: il 5 resta 3/5.
+
 ## Misconcezioni / note
 - Confonde ancora ordine limite e stop ("si esegue al primo prezzo disponibile"):
   il limite resta in coda nel book, non "scatta". Ri-verificare.
@@ -138,13 +147,8 @@ Topic: Trading azionario                     overall: ██████▏░�
 - Stile: il tutor decide il programma, lo studente non sceglie. NIENTE punteggio: non vuole sfide, vuole imparare.
 
 ## Da fare
-- Ripasso senza preavviso: limite vs stop vs stop-limit (sessione 2 serviva molto aiuto:
-  non ricordava i nomi), -50% => +100%, ETF non compensano le minusvalenze, fisso vs proporzionale.
-- Ripasso: correlazione (senza aiuto) per portare il 5 a 3/5; "buona azienda vs azione
-  conveniente".
-- Ripasso P/E senza aiuto: perché un P/E basso può essere una trappola (causa, non calcolo). FALLITO 2 volte:
-  tende a INVERTIRE P/E alto/basso <-> crescita attesa. Ritestare in ogni sessione finché lo dice da solo.
-- Ripasso: cara/economica = P/E non prezzo in euro (senza aiuto).
-- Prossimo nel 6: P/E forward vs trailing, perché il margine scende (costi, investimenti),
-  confronto P/E tra settori diversi. Poi rischio/rendimento atteso nel 5.
-- Poi: argomento 5 (rischio/diversificazione), 6 (analisi fondamentale, P/E da zero), 7, 8.
+- Portare tutti a 4/5 con ripassi misti. Restano a 3: 1 (spread/concorrenza nel book), 5 (volatilità:
+  meccanismo del recupero detto da solo), 7 (AT: ritestare trend/volumi/medie senza aiuto),
+  8 (effetto disposizione e leva senza aiuto).
+- Ripasso: perdita esiste quando il prezzo scende, non quando vendi; denaro prestato non è patrimonio.
+- Poi: valutazione finale mista (una domanda per argomento + un problema integrato).
