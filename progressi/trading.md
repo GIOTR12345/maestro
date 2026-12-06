@@ -5,13 +5,13 @@ Ultimo aggiornamento: 2026-12-06 (sessione 6)
 ## Mappa competenze
 
 ```
-Topic: Trading azionario                     overall: ███████▌░░ 75%
+Topic: Trading azionario                     overall: ███████▊░░ 78%
 --------------------------------------------------------------------
 1. Prezzo, bid/ask, spread     [████████░░]  4/5
 2. Tipi di ordine              [████████░░]  4/5
 3. Costi e attriti             [████████░░]  4/5
 4. Position sizing e stop      [████████░░]  4/5
-5. Rischio/rendimento, divers. [██████░░░░]  3/5
+5. Rischio/rendimento, divers. [████████░░]  4/5
 6. Analisi fondamentale        [████████░░]  4/5
 7. Analisi tecnica             [████████░░]  4/5
 8. Mentalità e bias            [██████░░░░]  3/5   (provvisorio)
@@ -134,6 +134,14 @@ Topic: Trading azionario                     overall: ███████▌�
   (toglie il debito dai SUOI soldi invece che dal totale). Con "vendi tutto e restituisci" -> 4k. Resta 3/5.
   Volatilità: +50/-50 -> 750 (ok da solo) ma spiegazione di nuovo "dimezza il capitale maggiore";
   invertito l'ordine -> 750, -50% richiede +100% (ok). Resta 3/5: deve dare il meccanismo GIUSTO al primo colpo.
+
+  Leva Marta (30k azioni = 18k suoi + 12k prestito, -25%): ha detto patrimonio 30k e diviso la perdita
+  tra soldi suoi e prestati -> spiegato con tabella (18k -> 10,5k, -41,7%). Luca (20k = 5k+15k, -25%):
+  dopo chiarimento -> 0 (e sotto zero con interessi) ok. 8 resta 3/5. NB: specificare SEMPRE
+  "X di azioni in tutto, di cui Y suoi e Z prestati" (le formulazioni ambigue lo mandano in confusione).
+  Volatilità: Anna -30% poi +30% -> "non in pari, servirebbe circa +50%" (esatto +42,9%; 1000->700->910):
+  meccanismo giusto AL PRIMO COLPO -> argomento 5 a 4/5.
+  Inizio VALUTAZIONE FINALE (sessione 6).
 
 ## Misconcezioni / note
 - Confonde ancora ordine limite e stop ("si esegue al primo prezzo disponibile"):
