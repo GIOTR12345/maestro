@@ -5,7 +5,7 @@ Ultimo aggiornamento: 2026-12-06 (sessione 6)
 ## Mappa competenze
 
 ```
-Topic: Trading azionario                     overall: ███████░░░ 70%
+Topic: Trading azionario                     overall: ███████▎░░ 73%
 --------------------------------------------------------------------
 1. Prezzo, bid/ask, spread     [██████░░░░]  3/5
 2. Tipi di ordine              [████████░░]  4/5
@@ -13,7 +13,7 @@ Topic: Trading azionario                     overall: ███████░�
 4. Position sizing e stop      [████████░░]  4/5
 5. Rischio/rendimento, divers. [██████░░░░]  3/5
 6. Analisi fondamentale        [████████░░]  4/5
-7. Analisi tecnica             [██████░░░░]  3/5   (provvisorio)
+7. Analisi tecnica             [████████░░]  4/5
 8. Mentalità e bias            [██████░░░░]  3/5   (provvisorio)
 --------------------------------------------------------------------
 ```
@@ -123,6 +123,12 @@ Topic: Trading azionario                     overall: ███████░�
   Volatilità: prima ha risposto "TER" (vero ma altro); poi "perdite pesano di più, è matematica";
   -20% -> +25% ok. Ancora non spontaneo il meccanismo del recupero: il 5 resta 3/5.
 
+  Bias: "ho perso quando il prezzo è sceso" (da solo, ok); prezzo di carico "poco peso" -> nessuno (tranne tasse);
+  decide guardando avanti (supporti, medie, POC). Leva senza tabella: 20k azioni, lombard 10k speso, -20%:
+  dopo = 6k (ok) ma "prima = 20k" -> stesso errore (non toglie il debito). -40%. Argomento 8 resta 3/5.
+  AT: rottura con metà volume poi rientro = "falsa ripartenza" (termine: falsa rottura), volume debole (ok da solo).
+  SMA20 45, entra 50 esce 40 -> sale "circa 1" (esatto +0,50). Argomento 7 a 4/5.
+
 ## Misconcezioni / note
 - Confonde ancora ordine limite e stop ("si esegue al primo prezzo disponibile"):
   il limite resta in coda nel book, non "scatta". Ri-verificare.
@@ -148,7 +154,6 @@ Topic: Trading azionario                     overall: ███████░�
 
 ## Da fare
 - Portare tutti a 4/5 con ripassi misti. Restano a 3: 1 (spread/concorrenza nel book), 5 (volatilità:
-  meccanismo del recupero detto da solo), 7 (AT: ritestare trend/volumi/medie senza aiuto),
-  8 (effetto disposizione e leva senza aiuto).
+  meccanismo del recupero detto da solo), 8 (leva: togliere SUBITO il debito dal patrimonio).
 - Ripasso: perdita esiste quando il prezzo scende, non quando vendi; denaro prestato non è patrimonio.
 - Poi: valutazione finale mista (una domanda per argomento + un problema integrato).
