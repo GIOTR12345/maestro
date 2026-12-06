@@ -5,9 +5,9 @@ Ultimo aggiornamento: 2026-12-06 (sessione 6)
 ## Mappa competenze
 
 ```
-Topic: Trading azionario                     overall: ███████▎░░ 73%
+Topic: Trading azionario                     overall: ███████▌░░ 75%
 --------------------------------------------------------------------
-1. Prezzo, bid/ask, spread     [██████░░░░]  3/5
+1. Prezzo, bid/ask, spread     [████████░░]  4/5
 2. Tipi di ordine              [████████░░]  4/5
 3. Costi e attriti             [████████░░]  4/5
 4. Position sizing e stop      [████████░░]  4/5
@@ -129,6 +129,12 @@ Topic: Trading azionario                     overall: ███████▎�
   AT: rottura con metà volume poi rientro = "falsa ripartenza" (termine: falsa rottura), volume debole (ok da solo).
   SMA20 45, entra 50 esce 40 -> sale "circa 1" (esatto +0,50). Argomento 7 a 4/5.
 
+  Spread pre-market largo = pochi partecipanti, poca concorrenza (da solo) -> argomento 1 a 4/5.
+  Leva 2:1 (4k suoi + 4k prestati): +10% -> +20% sul suo capitale (ok); ma "patrimonio reale = 0"
+  (toglie il debito dai SUOI soldi invece che dal totale). Con "vendi tutto e restituisci" -> 4k. Resta 3/5.
+  Volatilità: +50/-50 -> 750 (ok da solo) ma spiegazione di nuovo "dimezza il capitale maggiore";
+  invertito l'ordine -> 750, -50% richiede +100% (ok). Resta 3/5: deve dare il meccanismo GIUSTO al primo colpo.
+
 ## Misconcezioni / note
 - Confonde ancora ordine limite e stop ("si esegue al primo prezzo disponibile"):
   il limite resta in coda nel book, non "scatta". Ri-verificare.
@@ -153,7 +159,7 @@ Topic: Trading azionario                     overall: ███████▎�
 - Stile: il tutor decide il programma, lo studente non sceglie. NIENTE punteggio: non vuole sfide, vuole imparare.
 
 ## Da fare
-- Portare tutti a 4/5 con ripassi misti. Restano a 3: 1 (spread/concorrenza nel book), 5 (volatilità:
-  meccanismo del recupero detto da solo), 8 (leva: togliere SUBITO il debito dal patrimonio).
+- Portare tutti a 4/5 con ripassi misti. Restano a 3: 5 (volatilità:
+  meccanismo del recupero detto da solo), 8 (leva: patrimonio = attività totali - debiti; sbaglia sia contando il prestito come suo sia togliendolo dai suoi soldi).
 - Ripasso: perdita esiste quando il prezzo scende, non quando vendi; denaro prestato non è patrimonio.
 - Poi: valutazione finale mista (una domanda per argomento + un problema integrato).
