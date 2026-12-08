@@ -1,6 +1,6 @@
 # Stato tutor — Trading azionario
 
-Ultimo aggiornamento: 2026-12-06 (sessione 6)
+Ultimo aggiornamento: 2026-12-08 (sessione 7)
 
 ## Mappa competenze
 
@@ -17,6 +17,38 @@ Topic: Trading azionario                     overall: ████████�
 8. Mentalità e bias            [████████░░]  4/5
 --------------------------------------------------------------------
 ```
+
+## Ramo avanzato 1: Piano di trading (iniziato sessione 7)
+
+```
+Ramo avanzato: Piano di trading               overall: ███░░░░░░░ 30%
+--------------------------------------------------------------------
+1. Regole di ingresso          [██████░░░░]  3/5
+2. Regole di uscita            [██████░░░░]  3/5
+3. Rischio per operazione      [██████░░░░]  3/5
+4. Filtri ed eventi            [████░░░░░░]  2/5
+5. Diario e revisione          [░░░░░░░░░░]  0/5
+--------------------------------------------------------------------
+```
+Bozza del piano: `piano/piano-di-trading.md`. Ordine dei rami avanzati: 1 Piano di trading,
+2 Statistiche del trader, 3 Bilancio completo, 4 Asset allocation/ETF, 5 Opzioni, 6 Macro.
+
+- Sessione 7: ripasso bias FALLITO sui nomi (3a volta): ancoraggio ricavato con "ancora della nave",
+  effetto disposizione detto da me (lui: "opposizione"); mnemonico "disposto a vendere i vincenti".
+  Poco dopo ha detto "effetto disposizione" DA SOLO quando gli ho chiesto quale bias rischia nelle uscite a sensazione.
+  Ingresso: lista completa (SPY+settore uptrend, pullback Fibo 30-60%, DMI ~30, volumi); "segnali di
+  ripresa" reso preciso: chiusura sopra SMA10 + volume > SMA20 volumi (prima disse 2x, poi a 1,6x entrava:
+  la soglia scritta è 1x). Stop: sotto minimo pullback "a occhio" -> capito da solo che un titolo volatile
+  va stoppato dal rumore e serve size minore -> regola minimo - 0,5 ATR (lui ha tolto ATR intero: 42,8 invece di 43,9).
+  Size: prima ha usato la distanza dal supporto (1,10) invece di ingresso-stop (3,10), si è corretto -> 30 azioni (max 32).
+  Uscite: +2R vendi metà + breakeven + trailing (da solo). Trailing: lista vaga, poi rifiuta regole fisse
+  ("ogni azione è a sé") -> compromesso accettato: discrezione + rete di sicurezza chiusura sotto EMA20.
+  Gli ho spiegato perché si parte dalla sua strategia (piano personale) e cosa avremmo fatto senza.
+  Uscita a tempo: costo opportunità trovato da solo ("non posso comprare gli altri"). Regola: 1 mese;
+  segnali validi = istituzionali presenti/in acquisto (suo sistema AI su EDGAR), +DI>-DI con ADX 25-40,
+  notizie, indicatori privati; istituzionali che vendono = rosso -> esce. Ha un sistema suo che legge EDGAR.
+  Spiegato ritardo 13F (45 gg) vs Form 4/13D (pochi giorni): sui fondi <5% ha risposto "lo vedo dal grafico"
+  -> chiarito che il grafico dice CHE si vende, non CHI.
 
 ## Già coperto
 - Spread bid/ask: compri all'ask, vendi al bid (perdita immediata).
@@ -180,7 +212,10 @@ Topic: Trading azionario                     overall: ████████�
 - Stile: il tutor decide il programma, lo studente non sceglie. NIENTE punteggio: non vuole sfide, vuole imparare.
 
 ## Da fare
-- Corso base completato (obiettivo 4/5 su tutto). PROSSIMA SESSIONE: ramo avanzato "Piano di trading"
+- PROSSIMO nel Piano di trading: quanti giorni prima degli earnings,
+  rischio massimo totale (più posizioni aperte, correlate), diario. Ritestare nomi dei bias e
+  la formula size con rischio = ingresso - stop.
+- (storico) Corso base completato (obiettivo 4/5 su tutto). Ramo avanzato "Piano di trading"
   (regole scritte ingresso/uscita/size per il suo swing: rimbalzo su supporti/medie, SMA10/EMA20/EMA30,
   DMI, volumi; diario operazioni). Poi "Statistiche del trader" (win rate, R:R, aspettativa, drawdown),
   poi bilancio completo, asset allocation/ETF, opzioni, macro.
