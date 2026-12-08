@@ -1,6 +1,6 @@
 # Stato tutor — Trading azionario
 
-Ultimo aggiornamento: 2026-12-08 (sessione 7)
+Ultimo aggiornamento: 2026-12-08 (sessione 8)
 
 ## Mappa competenze
 
@@ -21,13 +21,13 @@ Topic: Trading azionario                     overall: ████████�
 ## Ramo avanzato 1: Piano di trading (iniziato sessione 7)
 
 ```
-Ramo avanzato: Piano di trading               overall: ███░░░░░░░ 30%
+Ramo avanzato: Piano di trading               overall: ██████░░░░ 60%
 --------------------------------------------------------------------
 1. Regole di ingresso          [██████░░░░]  3/5
 2. Regole di uscita            [██████░░░░]  3/5
-3. Rischio per operazione      [██████░░░░]  3/5
-4. Filtri ed eventi            [████░░░░░░]  2/5
-5. Diario e revisione          [░░░░░░░░░░]  0/5
+3. Rischio per operazione      [████████░░]  4/5
+4. Filtri ed eventi            [██████░░░░]  3/5
+5. Diario e revisione          [████░░░░░░]  2/5
 --------------------------------------------------------------------
 ```
 Bozza del piano: `piano/piano-di-trading.md`. Ordine dei rami avanzati: 1 Piano di trading,
@@ -49,6 +49,14 @@ Bozza del piano: `piano/piano-di-trading.md`. Ordine dei rami avanzati: 1 Piano 
   notizie, indicatori privati; istituzionali che vendono = rosso -> esce. Ha un sistema suo che legge EDGAR.
   Spiegato ritardo 13F (45 gg) vs Form 4/13D (pochi giorni): sui fondi <5% ha risposto "lo vedo dal grafico"
   -> chiarito che il grafico dice CHE si vende, non CHI.
+- Sessione 8: ripasso size 20k/1%, minimo 30, ATR 1,20, ingresso 32: ha tolto di nuovo l'ATR INTERO
+  (2a volta) -> scelto di cambiare la regola: stop = minimo - 1 ATR (ora il suo calcolo è giusto: 28,80, 60 azioni).
+  Earnings: esce giovedì prima della chiusura (risultati dopo la chiusura). Eccezione voluta da lui: segnale
+  ottimo -> entra/resta con size ridotta, aumenta dopo se tiene. Size sul gap: 200/(32x15%) = 41 ("neanche 50", ok).
+  Rischio totale: 5 semiconduttori = 5% e oltre col gap (da solo). Tetti scelti: 3% settore, 6% totale.
+  Breakeven = 0% (salvo gap, detto da lui); prudente: non riusa il rischio liberato finché non chiude.
+  Diario: non segna niente; "guardo il conto" -> con SPY +20% vs conto +10% capisce che non basta.
+  Colonna chiave "regole rispettate" (prima ha detto "-1R", poi giusta con una domanda). Creato piano/diario.md.
 
 ## Già coperto
 - Spread bid/ask: compri all'ask, vendi al bid (perdita immediata).
@@ -212,9 +220,8 @@ Bozza del piano: `piano/piano-di-trading.md`. Ordine dei rami avanzati: 1 Piano 
 - Stile: il tutor decide il programma, lo studente non sceglie. NIENTE punteggio: non vuole sfide, vuole imparare.
 
 ## Da fare
-- PROSSIMO nel Piano di trading: quanti giorni prima degli earnings,
-  rischio massimo totale (più posizioni aperte, correlate), diario. Ritestare nomi dei bias e
-  la formula size con rischio = ingresso - stop.
+- PROSSIMO: chiudere il Piano di trading (revisione periodica, ripasso ingresso/uscite senza aiuto,
+  nomi dei bias), poi ramo 2 "Statistiche del trader" (win rate, R medio, aspettativa, drawdown) usando il diario.
 - (storico) Corso base completato (obiettivo 4/5 su tutto). Ramo avanzato "Piano di trading"
   (regole scritte ingresso/uscita/size per il suo swing: rimbalzo su supporti/medie, SMA10/EMA20/EMA30,
   DMI, volumi; diario operazioni). Poi "Statistiche del trader" (win rate, R:R, aspettativa, drawdown),

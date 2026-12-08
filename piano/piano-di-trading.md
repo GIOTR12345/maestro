@@ -16,20 +16,31 @@
 - **Volume del giorno sopra la sua media a 20 giorni** (soglia minima 1x; più alto = segnale più forte).
 
 ## 4. Stop iniziale (deciso PRIMA di entrare)
-- **Stop = minimo del pullback − mezzo ATR.**
-- Esempio: minimo 45 $, ATR 2,20 $ → stop 43,90 $.
+- **Stop = minimo del pullback − 1 ATR.**
+- Esempio: minimo 45 $, ATR 2,20 $ → stop 42,80 $.
 
 ## 5. Size
 - **Azioni = (1% del conto) ÷ (ingresso − stop)**, arrotondate per difetto.
-- Esempio: conto 10.000 $, ingresso 47 $, stop 43,90 $ → 100 ÷ 3,10 = 32 (ne compra 30).
+- Esempio: conto 20.000 $, ingresso 32 $, minimo 30 $, ATR 1,20 $ → stop 28,80 $ → 200 ÷ 3,20 = 62 (ne compra 60).
 - Titoli molto volatili: stop più largo → meno azioni, stesso rischio in euro.
+- **Tetti di rischio** (somma dei rischi delle posizioni aperte):
+  - massimo **3% sullo stesso settore** (posizioni correlate = una scommessa sola);
+  - massimo **6% in totale**.
+  - Con un gap serale gli stop vengono saltati tutti insieme: il rischio reale può superare il tetto.
+  - Una posizione con stop a breakeven conta 0% (salvo gap). Scelta prudente di Giorgio: non usare quel
+    rischio liberato per nuove posizioni finché la posizione non è chiusa del tutto.
 
 ## 6. Uscite
 - **In perdita**: stop iniziale.
 - **A +2R** (2 volte il rischio iniziale): vendi metà, sposta lo stop al prezzo di entrata (breakeven).
 - **Resto della posizione**: uscita a discrezione (DMI, volumi, notizie).
 - **Rete di sicurezza obbligatoria**: chiusura sotto la **EMA20** → vendi tutto, senza discutere.
-- Prima degli earnings o di notizie pesanti: esci (o riduci la size).
+- **Earnings**: di regola esci entro la chiusura del giorno dei risultati se escono dopo la chiusura
+  (il giorno prima, se escono prima dell'apertura). Stessa cosa per notizie pesanti attese.
+  - **Eccezione** (segnale ottimo): puoi entrare o restare **con size ridotta**; se dopo gli earnings
+    il titolo tiene, aumenti la size.
+  - **Size ridotta = rischio massimo ÷ (prezzo × gap peggiore degli ultimi earnings)**: lo stop non
+    protegge dal gap. Esempio: 200 $ ÷ (32 $ × 15%) = 200 ÷ 4,80 = 41 azioni (contro 60 normali).
 - **Titolo fermo (uscita a tempo)**: dopo **1 mese** senza movimento (né stop né +2R):
   - **segnale rosso** (gli istituzionali vendono, dai depositi EDGAR) → vendi tutto;
   - **nessun segnale valido** → vendi tutto;
@@ -43,4 +54,8 @@
     tempestivo resta grafico + volumi.
 
 ## 7. Diario e revisione
-- *Da definire.*
+- Una riga per ogni operazione chiusa, nel file `piano/diario.md`.
+- La colonna chiave è **"Regole rispettate?"**: separa le perdite normali del piano (regole
+  rispettate) dagli errori di esecuzione (regole violate).
+- Il saldo del conto da solo non basta: confrontarlo con SPY nello stesso periodo.
+- Revisione: *da definire* (ogni quante operazioni, cosa si guarda) → ramo "Statistiche del trader".
