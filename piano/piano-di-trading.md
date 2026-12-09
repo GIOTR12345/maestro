@@ -66,3 +66,7 @@
   - Motivo: poche operazioni sono un campione troppo piccolo (con un piano che vince 4 volte su 10,
     3 perdite di fila capitano ~1 volta su 5); serve anche tempo per vedere mercati diversi.
   - Cosa misurare nella revisione del piano → ramo "Statistiche del trader".
+- **Freno d'emergenza sul drawdown** (calo dal massimo del conto):
+  - **−10%** → rischio dimezzato: 0,5% a operazione finché il conto non recupera.
+  - **−15%** → stop alle operazioni vere: revisione completa del diario, poi si riparte in paper trading.
+  - Non più stretto: −5% sono solo 5 perdite di fila, una serie normale anche per un piano sano.

@@ -75,13 +75,26 @@ Bozza del piano: `piano/piano-di-trading.md`. Ordine dei rami avanzati: 1 Piano 
   12.000 ok, recupero "~85% a occhio" (esatto +66,7%). Chi abbandona? "quello al 5%, distrugge patrimonio e
   testa" (ok); aggiunto da me: chi abbandona sul fondo non incassa mai l'aspettativa.
 
+- Sessione 10 (2026-12-09): aspettativa 30% a +3R / -1R -> +0,2R SENZA formula (ok) -> 4/5.
+  "Stessa aspettativa = equivalenti?" -> no, ma motivo "più vinci più funziona" (sbagliato): richiamato il
+  piano 6/10 -> si è irritato ("è ovvio, dipende dal rischio": giusto). B (30%) = serie di perdite più lunghe,
+  più difficile da seguire (ok, chiarito "difficile"). 12 perdite all'1% = 2400, -12% (ok).
+  Freno drawdown: ha chiesto a me -> consigliato -10% rischio dimezzato, -15% stop e paper trading;
+  perché non -5%: "5 perdite di fila sono normali" (ok). Scritto nel piano.
+  Diario di esempio (10 op.: +2,-1,-1,+1,5,-2 no,+3,-1,+0,5 no,-1,+2,5): totale +3,5R ok (ha saltato
+  l'aspettativa 0,35, gliel'ho data); costo stop spostato JPM = 1R ok da solo; uscita anticipata AVGO non
+  misurabile (ok, "non sappiamo dove usciva l'altra metà"). Drawdown max: ha detto "-2" (singola operazione)
+  -> con saldo progressivo in euro (1R=100) tutto giusto -> 10.200 -> 9.950 = 2,5R (ma "in 2 operazioni": erano 4).
+  R medio perdenti ~1,25 (esatto 1,2), con piano rispettato "sempre 1" -> "sicuro?" -> "i gap" (ok da solo) -> 4/5.
+  R medio perdenti 1,4: gap o stop spostati? -> "dalla colonna regole rispettate" (ok da solo).
+
 ```
-Ramo avanzato 2: Statistiche del trader        overall: ████░░░░░░ 40%
+Ramo avanzato 2: Statistiche del trader        overall: ███████░░░ 70%
 --------------------------------------------------------------------
-1. Win rate e R medio          [██████░░░░]  3/5
-2. Aspettativa                 [██████░░░░]  3/5
-3. Drawdown e recupero         [████░░░░░░]  2/5
-4. Statistiche dal diario      [░░░░░░░░░░]  0/5
+1. Win rate e R medio          [████████░░]  4/5
+2. Aspettativa                 [████████░░]  4/5
+3. Drawdown e recupero         [██████░░░░]  3/5
+4. Statistiche dal diario      [██████░░░░]  3/5
 --------------------------------------------------------------------
 ```
 
@@ -247,9 +260,10 @@ Ramo avanzato 2: Statistiche del trader        overall: ████░░░░
 - Stile: il tutor decide il programma, lo studente non sceglie. NIENTE punteggio: non vuole sfide, vuole imparare.
 
 ## Da fare
-- PROSSIMO: ramo 2 — ripasso aspettativa con caso nuovo (senza formula davanti), drawdown massimo
-  accettabile, calcolare le statistiche da un diario di esempio (win rate, R medio, aspettativa, drawdown);
-  dentro, ritestare le uscite del piano (+2R in prezzo, 1R = distanza, rete EMA20).
+- PROSSIMO: ramo 2 — portare a 4/5 drawdown (saldo progressivo, senza aiuto) e statistiche dal diario
+  (nuovo diario di esempio, tutte le statistiche da solo, incluso separare errori di esecuzione e gap);
+  ritestare le uscite del piano (+2R in prezzo, 1R = distanza, rete EMA20). Poi valutazione del ramo 2
+  e ramo 3 "Bilancio completo".
 - (storico) Corso base completato (obiettivo 4/5 su tutto). Ramo avanzato "Piano di trading"
   (regole scritte ingresso/uscita/size per il suo swing: rimbalzo su supporti/medie, SMA10/EMA20/EMA30,
   DMI, volumi; diario operazioni). Poi "Statistiche del trader" (win rate, R:R, aspettativa, drawdown),
