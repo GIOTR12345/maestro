@@ -58,4 +58,11 @@
 - La colonna chiave è **"Regole rispettate?"**: separa le perdite normali del piano (regole
   rispettate) dagli errori di esecuzione (regole violate).
 - Il saldo del conto da solo non basta: confrontarlo con SPY nello stesso periodo.
-- Revisione: *da definire* (ogni quante operazioni, cosa si guarda) → ramo "Statistiche del trader".
+- **Revisione su due livelli:**
+  - **Esecuzione — ogni mese**: si guarda la colonna "Regole rispettate?". Si corregge solo il
+    comportamento, le regole non si toccano.
+  - **Piano — dopo almeno 100 operazioni E almeno 1 anno**: si guardano i risultati in R e il
+    confronto con SPY. Solo qui si possono cambiare le regole.
+  - Motivo: poche operazioni sono un campione troppo piccolo (con un piano che vince 4 volte su 10,
+    3 perdite di fila capitano ~1 volta su 5); serve anche tempo per vedere mercati diversi.
+  - Cosa misurare nella revisione del piano → ramo "Statistiche del trader".

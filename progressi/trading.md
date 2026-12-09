@@ -1,6 +1,6 @@
 # Stato tutor — Trading azionario
 
-Ultimo aggiornamento: 2026-12-08 (sessione 8)
+Ultimo aggiornamento: 2026-12-09 (sessione 9)
 
 ## Mappa competenze
 
@@ -21,13 +21,13 @@ Topic: Trading azionario                     overall: ████████�
 ## Ramo avanzato 1: Piano di trading (iniziato sessione 7)
 
 ```
-Ramo avanzato: Piano di trading               overall: ██████░░░░ 60%
+Ramo avanzato: Piano di trading               overall: ███████░░░ 68%
 --------------------------------------------------------------------
-1. Regole di ingresso          [██████░░░░]  3/5
+1. Regole di ingresso          [████████░░]  4/5
 2. Regole di uscita            [██████░░░░]  3/5
 3. Rischio per operazione      [████████░░]  4/5
 4. Filtri ed eventi            [██████░░░░]  3/5
-5. Diario e revisione          [████░░░░░░]  2/5
+5. Diario e revisione          [██████░░░░]  3/5
 --------------------------------------------------------------------
 ```
 Bozza del piano: `piano/piano-di-trading.md`. Ordine dei rami avanzati: 1 Piano di trading,
@@ -57,6 +57,33 @@ Bozza del piano: `piano/piano-di-trading.md`. Ordine dei rami avanzati: 1 Piano 
   Breakeven = 0% (salvo gap, detto da lui); prudente: non riusa il rischio liberato finché non chiude.
   Diario: non segna niente; "guardo il conto" -> con SPY +20% vs conto +10% capisce che non basta.
   Colonna chiave "regole rispettate" (prima ha detto "-1R", poi giusta con una domanda). Creato piano/diario.md.
+- Sessione 9 (2026-12-09): ingresso con volume 0,8x -> non entra (ok da solo). Ritracciamento: l'ha letto
+  come calo del prezzo (colpa della mia domanda ambigua) -> spiegato "% della salita"; 40->60, 50% = 50 ok.
+  Uscite: ha detto "vendi metà a breakeven" (confonde trigger e stop) -> +2R = 58 ok dopo correzione, ma
+  "1R = 54" (prezzo invece di distanza 4$). Rete EMA20: NON la ricordava ("dipende, stop a 60") -> ricordata.
+  BIAS: "effetto disposizione" detto da solo (applicato a un vincente da tenere: non preciso) e "ANCORAGGIO"
+  detto da solo al primo colpo -> ripasso nomi superato. Revisione: 3 perdite su 3 con regole rispettate ->
+  non cambia (ok); propone 1 anno + 100 trade -> definiti due livelli (esecuzione mensile / piano 100 trade
+  + 1 anno), scritto nel piano. Stop abbassato 3 volte = esecuzione, "lo stop non si tocca" (ok).
+  Da ritestare: uscite complete senza aiuto (+2R in prezzo, EMA20 obbligatoria). Iniziato ramo 2.
+- Ramo 2 (sessione 9): 4x(+2R) + 6x(-1R) = +2R, media +0,2R, 400$ con 1R=200 (ok, cita le commissioni).
+  Aspettativa (formula data). Piano 60% / +1R / -2R -> -0,2R (ok). Vincenti piccoli + perdenti grandi =
+  "vende i profitti piccoli, tiene le perdite aperte" -> EFFETTO DISPOSIZIONE (detto da solo, applicato giusto).
+  Uscite entrata 40 / stop 37: +2R = 46 ok; poi ha detto solo "trailing stop" -> con schema a buchi:
+  metà a 46, stop a breakeven, resto esce sotto EMA20 (ok). Uscite: quasi 4/5, serve una risposta completa spontanea.
+  Drawdown: 8 perdite all'1% = -1600, -8% (ok); al 5%: prima ha rifatto il caso 1% (ripetere i dati!), poi
+  12.000 ok, recupero "~85% a occhio" (esatto +66,7%). Chi abbandona? "quello al 5%, distrugge patrimonio e
+  testa" (ok); aggiunto da me: chi abbandona sul fondo non incassa mai l'aspettativa.
+
+```
+Ramo avanzato 2: Statistiche del trader        overall: ████░░░░░░ 40%
+--------------------------------------------------------------------
+1. Win rate e R medio          [██████░░░░]  3/5
+2. Aspettativa                 [██████░░░░]  3/5
+3. Drawdown e recupero         [████░░░░░░]  2/5
+4. Statistiche dal diario      [░░░░░░░░░░]  0/5
+--------------------------------------------------------------------
+```
 
 ## Già coperto
 - Spread bid/ask: compri all'ask, vendi al bid (perdita immediata).
@@ -220,8 +247,9 @@ Bozza del piano: `piano/piano-di-trading.md`. Ordine dei rami avanzati: 1 Piano 
 - Stile: il tutor decide il programma, lo studente non sceglie. NIENTE punteggio: non vuole sfide, vuole imparare.
 
 ## Da fare
-- PROSSIMO: chiudere il Piano di trading (revisione periodica, ripasso ingresso/uscite senza aiuto,
-  nomi dei bias), poi ramo 2 "Statistiche del trader" (win rate, R medio, aspettativa, drawdown) usando il diario.
+- PROSSIMO: ramo 2 — ripasso aspettativa con caso nuovo (senza formula davanti), drawdown massimo
+  accettabile, calcolare le statistiche da un diario di esempio (win rate, R medio, aspettativa, drawdown);
+  dentro, ritestare le uscite del piano (+2R in prezzo, 1R = distanza, rete EMA20).
 - (storico) Corso base completato (obiettivo 4/5 su tutto). Ramo avanzato "Piano di trading"
   (regole scritte ingresso/uscita/size per il suo swing: rimbalzo su supporti/medie, SMA10/EMA20/EMA30,
   DMI, volumi; diario operazioni). Poi "Statistiche del trader" (win rate, R:R, aspettativa, drawdown),
