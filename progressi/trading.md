@@ -1,6 +1,6 @@
 # Stato tutor — Trading azionario
 
-Ultimo aggiornamento: 2026-12-10 (sessione 11)
+Ultimo aggiornamento: 2026-12-10 (sessione 12)
 
 ## Mappa competenze
 
@@ -21,10 +21,10 @@ Topic: Trading azionario                     overall: ████████�
 ## Ramo avanzato 1: Piano di trading (iniziato sessione 7)
 
 ```
-Ramo avanzato: Piano di trading               overall: ███████░░░ 68%
+Ramo avanzato: Piano di trading               overall: ███████░░░ 72%
 --------------------------------------------------------------------
 1. Regole di ingresso          [████████░░]  4/5
-2. Regole di uscita            [██████░░░░]  3/5
+2. Regole di uscita            [████████░░]  4/5
 3. Rischio per operazione      [████████░░]  4/5
 4. Filtri ed eventi            [██████░░░░]  3/5
 5. Diario e revisione          [██████░░░░]  3/5
@@ -277,7 +277,39 @@ Ramo avanzato 2: Statistiche del trader        overall: ████████
 - Stile: il tutor decide il programma, lo studente non sceglie. NIENTE punteggio: non vuole sfide, vuole imparare.
 
 ## Da fare
-- PROSSIMO: ramo 3 "Bilancio completo" (conto economico, stato patrimoniale, flussi di cassa, debito,
+## Ramo avanzato 3: Bilancio completo (iniziato sessione 12)
+
+```
+Ramo avanzato 3: Bilancio completo             overall: ████░░░░░░ 44%
+--------------------------------------------------------------------
+1. Conto economico e margini   [██████░░░░]  3/5
+2. Stato patrimoniale          [██████░░░░]  3/5
+3. Flussi di cassa             [██░░░░░░░░]  1/5
+4. Utile vs cassa              [████░░░░░░]  2/5
+5. Debito e solidità           [████░░░░░░]  2/5
+--------------------------------------------------------------------
+```
+- Sessione 12: ripasso a sorpresa uscite: chiusura sotto EMA20 -> "vendo tutto e basta" (ok da solo:
+  uscite del Piano di trading -> 4/5). Diagnostica ramo 3: 100 attività - 70 debiti = 30 (giusto, "prima volta
+  che lo sento", non conosce "patrimonio netto"); utile 10 ma cassa -5 -> "forse ha pagato gli azionisti?"
+  (una causa); A senza debito / B interessi 8, utile operativo 6 -> intuizione giusta, numeri (6 / -2) dati da me;
+  fabbrica 50 mln su 10 anni -> pensa a pagamenti scaglionati, non conosce l'ammortamento.
+  Ordine scelto: stato patrimoniale -> ammortamento -> flussi di cassa -> utile vs cassa -> debito.
+  Ha chiesto perché non partire dal punto 1 (spiegato: già 3/5 + serve l'ammortamento); "organizza tu, per gradi".
+  Stato patrimoniale: attivo = cosa possiede (pensava "incassi": chiarito stock vs flusso). Prestito 20:
+  prima 120/70/10 -> con analogia casa 120/90/30 (ok). Debiti includono i costi? -> no se già pagati.
+  Perdita 10 pagata in cassa -> 110/90/20 (ok da solo). Perdita 10/anno -> PN a zero in 2 anni, "game over
+  per gli azionisti" (ok; precisato: creditori prima, azionisti per ultimi). Stato patrimoniale -> 3/5.
+  Ammortamento (fabbrica 50 / 10 anni = 5/anno): tutto subito -> "-30 poi rosa e fiori" (ok da solo).
+  Cassa 1° anno (+20 -50): prima confuso ("35 disponibili?", "mi hai detto 15 di utile") -> distinti utile
+  (contabile) e cassa -> -30 ok. Domanda diagnostica rivista: "ha pagato l'ammortamento" -> corretto da solo:
+  "ha segnato 5 nei costi, ma ne ha pagati 50 subito" (ok). Introdotto il nome capex.
+  Utile vs cassa -> 2/5 (ritestare con un caso nuovo).
+
+- PROSSIMO: ramo 3, gradino 3 "Flussi di cassa". Domanda in sospeso: classificare in operativo /
+  investimenti / finanziamento: incassi clienti, fabbrica 50, prestito 20, dividendi. Poi free cash flow,
+  ritest utile vs cassa con caso nuovo, poi debito e solidità.
+- (storico) ramo 3 "Bilancio completo" (conto economico, stato patrimoniale, flussi di cassa, debito,
   cash flow vs utile). Ripassi a sorpresa: uscite del piano (rete EMA20), aspettativa per operazione (non il totale).
   Ramo 2 "Statistiche del trader" COMPLETATO (valutazione 4,5/5).
 - (storico) Corso base completato (obiettivo 4/5 su tutto). Ramo avanzato "Piano di trading"
