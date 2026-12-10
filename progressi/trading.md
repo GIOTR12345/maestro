@@ -1,6 +1,6 @@
 # Stato tutor — Trading azionario
 
-Ultimo aggiornamento: 2026-12-09 (sessione 9)
+Ultimo aggiornamento: 2026-12-10 (sessione 11)
 
 ## Mappa competenze
 
@@ -87,14 +87,31 @@ Bozza del piano: `piano/piano-di-trading.md`. Ordine dei rami avanzati: 1 Piano 
   -> con saldo progressivo in euro (1R=100) tutto giusto -> 10.200 -> 9.950 = 2,5R (ma "in 2 operazioni": erano 4).
   R medio perdenti ~1,25 (esatto 1,2), con piano rispettato "sempre 1" -> "sicuro?" -> "i gap" (ok da solo) -> 4/5.
   R medio perdenti 1,4: gap o stop spostati? -> "dalla colonna regole rispettate" (ok da solo).
+- Sessione 11 (2026-12-10): diario nuovo (+1,5 -1 -1 -1 +2 -1 -1,5 +3 -1 +0,5; 10k, 1R=100). Saldi: si è fermato
+  a 4 e ha dichiarato il DD lì (10150->9850); poi ha saltato un'operazione; rifatti da solo tutti giusti. Ha detto
+  il minimo (9800) senza la distanza; picco giusto 10150 (non 10050) -> DD 350 = 3,5R (numeri dati da me).
+  "Perché non da 10050": "dal picco più alto" (precisato: prima del minimo). DD resta 3/5.
+  Totale +0,5R, poi con domanda: win rate 40%, aspettativa 0,05R (ok). Perché più bassa del piano 40%/+2R:
+  -1,5 = stop spostato o gap (da solo, entrambe le cause); vincenti sotto 2R (ok). Vincente <2R senza violare
+  regole: "fondi che escono, earnings" (ok). Statistiche dal diario -> 4/5.
+  NB: continua a fermarsi a metà nelle domande con più numeri: chiedere un numero alla volta.
+  Uscite: metà a +2R + resto a breakeven = ha detto "+2R" -> con esempio in dollari "+1R" (ok).
+  DD 12.000 -> 9.000 = 25% (ok); recupero "30%" (esatto 33,3%); PERCHÉ: "calo calcolato su 12.000,
+  rialzo sulla cifra piccola 9.000" -> meccanismo giusto al primo colpo -> drawdown 4/5.
+  Ramo 2 tutto a 4/5 -> iniziata la valutazione del ramo 2.
+- VALUTAZIONE RAMO 2 (2026-12-10): 4,5/5 -> SUPERATA. 1 aspettativa 5/10, +1,5/-1 = 0,25R ✓ |
+  2 DD saldi 10.000..10.800 = 700 € (10.600 -> 9.900) ✓ | 3 sei perdite all'1%: non cambia, campione piccolo,
+  controlla regole ✓ | 4 entra 30 stop 28 -> metà a 34, stop a 30 ✓ | 5 diario con stop spostato: totale -1R
+  e 0R con regole (giusti) ma ha dato i TOTALI invece dell'aspettativa (-0,2R a operazione) -> ½.
+  Punti deboli: si ferma ai totali / a metà dei calcoli a più passaggi.
 
 ```
-Ramo avanzato 2: Statistiche del trader        overall: ███████░░░ 70%
+Ramo avanzato 2: Statistiche del trader        overall: ████████░░ 80%
 --------------------------------------------------------------------
 1. Win rate e R medio          [████████░░]  4/5
 2. Aspettativa                 [████████░░]  4/5
-3. Drawdown e recupero         [██████░░░░]  3/5
-4. Statistiche dal diario      [██████░░░░]  3/5
+3. Drawdown e recupero         [████████░░]  4/5
+4. Statistiche dal diario      [████████░░]  4/5
 --------------------------------------------------------------------
 ```
 
@@ -260,10 +277,9 @@ Ramo avanzato 2: Statistiche del trader        overall: ███████░
 - Stile: il tutor decide il programma, lo studente non sceglie. NIENTE punteggio: non vuole sfide, vuole imparare.
 
 ## Da fare
-- PROSSIMO: ramo 2 — portare a 4/5 drawdown (saldo progressivo, senza aiuto) e statistiche dal diario
-  (nuovo diario di esempio, tutte le statistiche da solo, incluso separare errori di esecuzione e gap);
-  ritestare le uscite del piano (+2R in prezzo, 1R = distanza, rete EMA20). Poi valutazione del ramo 2
-  e ramo 3 "Bilancio completo".
+- PROSSIMO: ramo 3 "Bilancio completo" (conto economico, stato patrimoniale, flussi di cassa, debito,
+  cash flow vs utile). Ripassi a sorpresa: uscite del piano (rete EMA20), aspettativa per operazione (non il totale).
+  Ramo 2 "Statistiche del trader" COMPLETATO (valutazione 4,5/5).
 - (storico) Corso base completato (obiettivo 4/5 su tutto). Ramo avanzato "Piano di trading"
   (regole scritte ingresso/uscita/size per il suo swing: rimbalzo su supporti/medie, SMA10/EMA20/EMA30,
   DMI, volumi; diario operazioni). Poi "Statistiche del trader" (win rate, R:R, aspettativa, drawdown),
