@@ -1,6 +1,6 @@
 # Stato tutor — Trading azionario
 
-Ultimo aggiornamento: 2026-12-11 (sessione 13)
+Ultimo aggiornamento: 2026-12-11 (sessione 14, ramo 4 completato)
 
 ## Mappa competenze
 
@@ -336,7 +336,51 @@ Ramo avanzato 3: Bilancio completo             overall: ████████
   3 copertura 2 vs 10, B più solida ✓ | 4 utile 40, operativo -10, crediti +50 -> clienti non pagano, rischio
   liquidità ✓ (aggiunto da me: utili di carta) | 5 emissione 10->20 mln azioni: EPS 2->1, P/E 20->40 ✓.
   Punto debole: nelle domande in due parti si ferma alla prima.
-- PROSSIMO: ramo 4 "Asset allocation / ETF". Ramo 3 "Bilancio completo" COMPLETATO (valutazione 5/5).
+- Ramo 3 "Bilancio completo" COMPLETATO (valutazione 5/5).
+
+## Ramo avanzato 4: Asset allocation ed ETF (iniziato sessione 14)
+
+```
+Ramo avanzato 4: Asset allocation ed ETF       overall: ████████░░ 80%
+--------------------------------------------------------------------
+1. Come funziona un ETF        [████████░░]  4/5
+2. Tipi di ETF                 [████████░░]  4/5
+3. Asset allocation            [████████░░]  4/5
+4. Ribilanciamento             [████████░░]  4/5
+5. Costi e tasse degli ETF     [████████░░]  4/5
+--------------------------------------------------------------------
+```
+- Sessione 14 diagnostica: ETF S&P 500 -> "possiedo un ETF che replica, prezzo traballante" (non sa che
+  possiede quote di un fondo con le 500 azioni). Accumulazione/distribuzione ok (dice "interessi" per dividendi).
+  100% azioni -40% = -4000 ok; 60/40 -> "circa 2500" (esatto 2400, -24%). 60/40 diventato 75/25 -> ribilancia
+  vendendo azioni, "per la diversificazione" (motivo più preciso: tornare al rischio scelto).
+  Tasse/costi non testati: dal corso base punto debole (ETF = redditi di capitale, non compensabili).
+  ETF: emittente fallisce -> "restano miei, patrimonio separato" (ok). Sintetica -> banca non mantiene
+  l'accordo = rischio controparte (ok; + ipotesi fondo in bancarotta: chiarito). NAV 100 / borsa 95 ->
+  market maker compra a 95 e rimborsa a 100 (ok: arbitraggio) -> Come funziona un ETF 3/5.
+  TER 0,07% / 0,50% su 10k = 7 / 50 € (ok). Tasse: minus azioni 2000 + gain ETF 3000 -> "pago tutto" (ok, 780 €);
+  minus ETF 2000 + gain azione 3000 -> 1000 (ok: asimmetria) -> Costi e tasse 3/5.
+  Asset allocation: ha detto "sei troppo vago" -> dare scelte concrete (portafogli X 80/20, Y 30/70).
+  X a Marco, Y ad Anna; perché: Y stabile nel breve, Marco ha tempo (ok). Marco vende a -30% -> "non deve
+  vendere e basta" -> richiamo ramo 2 -> "meglio un portafoglio più prudente" (ok) -> Asset allocation 4/5.
+  Ribilanciamento 60/40 su 10k, azioni +50%: totale prima 12k (errore) -> 13k; target ~8k (esatto 7800);
+  "non farmi usare la calcolatrice" -> NIENTE CONTI LUNGHI, dare i numeri e chiedere il concetto.
+  Vantaggio della regola: "seguire la regola senza cadere in tentazioni" (ok) -> Ribilanciamento 4/5.
+  Tipi di ETF: Marco 30 anni -> accumulazione per interesse composto (ok). Core = World per diversificazione (ok).
+  Avvocato del diavolo "semiconduttori hanno reso di più" -> "è ciclico, prima non ha fatto niente" (ok) -> 4/5.
+  Ritest NAV: non ricordava cosa fosse il NAV né perché il prezzo resta vicino ("non lo so"); con l'esempio
+  95/100 ok, ma "se comprano il prezzo scende" e caso 105 -> "95" (confuso, stanco). Spiegato in modo conciso
+  -> "vendono in borsa, fanno scendere il prezzo" (ok). Come funziona un ETF resta 3/5.
+  "Voglio che arrivi tutto almeno a 4/5". Minus da azioni: usabili contro azione sì, ETF no (ok); entro 4 anni (ok)
+  -> Costi e tasse 4/5. NAV 50 / borsa 48 -> comprano, prezzo sale (ok). Sintetica -> "la banca non rispetta
+  l'accordo" (ok) -> Come funziona un ETF 4/5. Tutto il ramo 4 a 4/5 -> iniziata valutazione ramo 4.
+- VALUTAZIONE RAMO 4 (2026-12-11): 5/5 -> SUPERATA. 1 emittente fallisce -> soldi restano, patrimonio "esterno"
+  (separato) ✓ | 2 Luca 45 anni vende a -40% -> 60/40, più stabile ✓ | 3 da 70/30 a 55/45 -> vende obbligazioni,
+  compra azioni ✓ | 4 Anna vuole entrate trimestrali -> distribuzione ✓ | 5 ribilanciamento con gain ETF 2000 e
+  minus azioni 2000 -> paga su tutti i 2000, non compensabili ✓ (520 €; consiglio: ribilanciare con nuovi versamenti).
+- PROSSIMO: prima chiudere il ramo 1 "Piano di trading" (filtri ed eventi 3/5, diario e revisione 3/5 -> 4/5),
+  poi ramo 5 "Opzioni", poi 6 "Macro". Ramo 4 "Asset allocation ed ETF" COMPLETATO (valutazione 5/5).
+  Stile: domande nette, spiegazioni brevi, niente conti lunghi (calcoli semplici a mente).
 - (storico) ramo 3 "Bilancio completo" (conto economico, stato patrimoniale, flussi di cassa, debito,
   cash flow vs utile). Ripassi a sorpresa: uscite del piano (rete EMA20), aspettativa per operazione (non il totale).
   Ramo 2 "Statistiche del trader" COMPLETATO (valutazione 4,5/5).
