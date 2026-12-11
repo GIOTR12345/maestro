@@ -21,13 +21,13 @@ Topic: Trading azionario                     overall: ████████�
 ## Ramo avanzato 1: Piano di trading (iniziato sessione 7)
 
 ```
-Ramo avanzato: Piano di trading               overall: ████████░░ 76%
+Ramo avanzato: Piano di trading               overall: ████████░░ 80%   CHIUSO
 --------------------------------------------------------------------
 1. Regole di ingresso          [████████░░]  4/5
 2. Regole di uscita            [████████░░]  4/5
 3. Rischio per operazione      [████████░░]  4/5
 4. Filtri ed eventi            [████████░░]  4/5
-5. Diario e revisione          [██████░░░░]  3/5
+5. Diario e revisione          [████████░░]  4/5
 --------------------------------------------------------------------
 ```
 Bozza del piano: `piano/piano-di-trading.md`. Ordine dei rami avanzati: 1 Piano di trading,
@@ -403,7 +403,52 @@ Ramo avanzato 4: Asset allocation ed ETF       overall: ████████
 - Ramo 1 "Piano di trading" CHIUSO (valutazione 3,5/5 + ripasso regole numeriche superato).
   Ripasso leggero futuro: tetti 3%/6% e freno drawdown -10%/-15%.
 - RAMO 5 "Opzioni" iniziato: diagnostica O1 posta ("cos'è una call, con parole tue"), NON ancora risposta.
-- >>> PROSSIMO: ripartire dalla O1 (diagnostica ramo 5 Opzioni), poi ramo 6 "Macro".
+- (storico) ramo 5 Opzioni, poi ramo 6 "Macro".
+
+## Ramo avanzato 5: Opzioni (iniziato 2026-12-12, da zero su sua richiesta)
+
+```
+Ramo avanzato 5: Opzioni                       overall: ████████░░ 80%   COMPLETATO
+--------------------------------------------------------------------
+1. Call e put: diritto, non obbligo   [████████░░]  4/5
+2. Strike, scadenza, premio           [████████░░]  4/5
+3. Guadagno/perdita a scadenza        [████████░░]  4/5
+4. Valore temporale e volatilità      [████████░░]  4/5
+5. Usi e rischi (copertura, vendita)  [████████░░]  4/5
+--------------------------------------------------------------------
+```
+- Sessione 17 (2026-12-12): la O1 risultava fatta ma la risposta non era salvata; ha chiesto di ripartire
+  da zero "così capisco meglio" -> niente diagnostica, si insegna dal punto 1.
+  Call spiegata (caparra casa). Strike 50, azione 40 -> non esercita (ok); perde il premio 2 (ok);
+  azione 60 -> 10-2 = 8 (ok). Put strike 50, premio 3, azione 35 -> esercita, 12 (ok); azione 60 -> non
+  esercita, perde il premio (ok). Call e put -> 3/5; Guadagno a scadenza -> 2/5.
+  Strike: azione 50, call 45 vs 55 -> "B, punta al rialzo" (errore), "uguale", poi casi uno a uno ok ma ancora
+  "B perché nessuno esercita" -> spiegato (premio = prezzo del diritto, biglietto vincente). Ritest put 60 vs 40:
+  con una domanda guidata "guadagno 10, premio più alto" (ok). Strike/premio -> 2/5 (RITESTARE senza aiuto).
+  Scadenza 1 mese vs 1 anno -> F, più tempo (ok da solo). Volatile vs tranquilla -> H (ok da solo).
+  Valore temporale e volatilità -> 3/5.
+  Ha chiesto se si esercita quando vuole -> americana/europea + si può rivendere l'opzione.
+  Copertura earnings con 100 azioni -> put, "sono già long" (ok). Put 50/premio 2, crollo a 35: +13 put, -15
+  azione, "limitato le perdite" (totale -2 detto da me). Vendita call scoperta strike 50, azione 90: deve
+  ricomprare, perdita illimitata (ok da solo; 38 detto da me). Covered call strike 60 premio 2, azione 90:
+  12, "se mi facevo i fatti miei incassavo 90" (ok: rinuncia al rialzo). Usi e rischi -> 3/5.
+  Ripasso strike: azione 100, call 90 vs 110 -> "110" (DI NUOVO: confonde strike e premio) -> "a 90 paghi
+  l'azione..." -> "90 già in guadagno, costa di più" (ok). Put 120 vs 80 -> 120 (ok da solo) -> Strike 3/5.
+  Call 40/premio 3, azione 45 -> +2 (ok). Azione 42 -> "non esercito, pagherei altri 3" (premio = costo già
+  sostenuto, sunk cost) -> "sempre 1" -> spiegato (-1 esercitando, -3 no; legato al prezzo di carico).
+  Ritest put 30/premio 4, azione 28 -> "perdo solo 2" (ok) -> Guadagno a scadenza 3/5.
+  Ripasso misto: ribasso con rischio fisso -> "compro azioni put" (ok, termine: una put) -> Call e put 4/5.
+  Call ferma 2 mesi -> "vale meno perché non è in guadagno" -> con domanda: "il tempo" (ok). Premi prima degli
+  earnings salgono "perché tutti si coprono" (motivo: volatilità attesa); dopo si riabbassano (ok, IV crush)
+  -> Valore temporale 4/5. Call scoperta vs covered: deve ricomprare a qualsiasi prezzo (ok) -> Usi 4/5.
+  Call 20/premio 2, azione 21 -> esercita, perde 1 invece di 2 (ok da solo) -> Guadagno a scadenza 4/5.
+  Azione 70, call 60 vs 80: costa meno 80 (ok da solo) -> Strike 4/5. Ramo 5 tutto a 4/5 -> valutazione.
+- VALUTAZIONE RAMO 5 (2026-12-12): 4,5/5 -> SUPERATA. 1 put 60/premio 3, azione 50 -> +7 ✓ | 2 azione 30,
+  call 25 vs 35 -> 25 ✓ | 3 2 settimane vs 6 mesi -> 6 mesi ✓ | 4 entrata extra, vende volentieri a 50 ->
+  covered call ✓ ma strike 40 invece di 50 -> ½ (ha obiettato "a 50 nessuno compra": spiegato, OTM costa poco
+  ma si vende) | 5 call prima earnings, azione sale poco, call vale meno -> premio caro per alta volatilità ✓.
+- Ramo 5 "Opzioni" COMPLETATO (valutazione 4,5/5).
+- >>> PROSSIMO: ramo 6 "Macro" (ultimo ramo previsto).
 - PROSSIMO (vecchio): riprendere dalla Domanda 10 (diario e revisione 3/5 -> 4/5, ancora 2-3 domande), poi VALUTAZIONE
   RAMO 1 (5 domande; gli ho detto così), poi ramo 5 "Opzioni", poi 6 "Macro". Ramo 4 "Asset allocation ed ETF" COMPLETATO (valutazione 5/5).
   Stile: domande nette, spiegazioni brevi, niente conti lunghi (calcoli semplici a mente).
