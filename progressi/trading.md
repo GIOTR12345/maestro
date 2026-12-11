@@ -1,6 +1,6 @@
 # Stato tutor — Trading azionario
 
-Ultimo aggiornamento: 2026-12-11 (sessione 14, ramo 4 completato)
+Ultimo aggiornamento: 2026-12-11 (sessione 15, ramo 1: filtri a 4/5, in corso diario e revisione)
 
 ## Mappa competenze
 
@@ -21,12 +21,12 @@ Topic: Trading azionario                     overall: ████████�
 ## Ramo avanzato 1: Piano di trading (iniziato sessione 7)
 
 ```
-Ramo avanzato: Piano di trading               overall: ███████░░░ 72%
+Ramo avanzato: Piano di trading               overall: ████████░░ 76%
 --------------------------------------------------------------------
 1. Regole di ingresso          [████████░░]  4/5
 2. Regole di uscita            [████████░░]  4/5
 3. Rischio per operazione      [████████░░]  4/5
-4. Filtri ed eventi            [██████░░░░]  3/5
+4. Filtri ed eventi            [████████░░]  4/5
 5. Diario e revisione          [██████░░░░]  3/5
 --------------------------------------------------------------------
 ```
@@ -378,8 +378,18 @@ Ramo avanzato 4: Asset allocation ed ETF       overall: ████████
   (separato) ✓ | 2 Luca 45 anni vende a -40% -> 60/40, più stabile ✓ | 3 da 70/30 a 55/45 -> vende obbligazioni,
   compra azioni ✓ | 4 Anna vuole entrate trimestrali -> distribuzione ✓ | 5 ribilanciamento con gain ETF 2000 e
   minus azioni 2000 -> paga su tutti i 2000, non compensabili ✓ (520 €; consiglio: ribilanciare con nuovi versamenti).
-- PROSSIMO: prima chiudere il ramo 1 "Piano di trading" (filtri ed eventi 3/5, diario e revisione 3/5 -> 4/5),
-  poi ramo 5 "Opzioni", poi 6 "Macro". Ramo 4 "Asset allocation ed ETF" COMPLETATO (valutazione 5/5).
+- Sessione 15 (2026-12-11, ramo 1): earnings giovedì dopo chiusura, segnale lunedì -> "non si compra, non ha
+  tempo di svilupparsi" (ok da solo). Regola scelta da lui: entra solo se mancano almeno 20 giorni di borsa
+  (~1 mese) agli earnings; costo: si entra ~2 mesi su 3 (ok da solo). SPY in downtrend con posizione aperta:
+  voleva vendere tutto -> capito da solo che la rottura di Dow su SPY arriva tardi, resta la EMA20 del titolo.
+  Filtro SPY all'ingresso: voleva EMA20+SMA50+Dow -> capito che la EMA20 blocca proprio i pullback (ok), poi
+  ha RIFIUTATO una regola: "SPY a occhio". Compromesso: giudizio a occhio scritto nel diario (nuova colonna),
+  verificabile alla revisione (l'ha proposto lui con una domanda). Filtri ed eventi -> 4/5.
+  Interrotto sulla Domanda 10 (non risposta): 100 operazioni in 1 anno, regole rispettate, aspettativa +0,1R,
+  conto +8% vs SPY +15% -> il piano funziona? cosa concludi? (atteso: aspettativa positiva ma batte meno di
+  SPY -> meglio spostare capitale sul core ETF / rivedere il piano; collegare al core-satellite).
+- PROSSIMO: riprendere dalla Domanda 10 (diario e revisione 3/5 -> 4/5, ancora 2-3 domande), poi VALUTAZIONE
+  RAMO 1 (5 domande; gli ho detto così), poi ramo 5 "Opzioni", poi 6 "Macro". Ramo 4 "Asset allocation ed ETF" COMPLETATO (valutazione 5/5).
   Stile: domande nette, spiegazioni brevi, niente conti lunghi (calcoli semplici a mente).
 - (storico) ramo 3 "Bilancio completo" (conto economico, stato patrimoniale, flussi di cassa, debito,
   cash flow vs utile). Ripassi a sorpresa: uscite del piano (rete EMA20), aspettativa per operazione (non il totale).

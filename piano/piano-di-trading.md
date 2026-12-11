@@ -3,9 +3,14 @@
 *Costruito nel ramo avanzato del tutor, sessione del 2026-12-08. Le regole marcate "da definire" verranno completate nelle prossime sessioni.*
 
 ## 1. Filtri (tutti obbligatori)
-- SPY in uptrend.
+- SPY in uptrend: **giudizio a occhio** (scelta di Giorgio, niente regola fissa). Il giudizio va scritto
+  nel diario a ogni ingresso, così alla revisione del piano si verifica se l'occhio ha funzionato.
+  La protezione in uscita resta la EMA20 del titolo (scatta prima della rottura del trend di SPY).
 - Settore del titolo in uptrend.
-- Niente earnings o notizie pesanti in arrivo durante l'operazione (*da definire: quanti giorni prima*).
+- Niente earnings o notizie pesanti in arrivo durante l'operazione: **si entra solo se mancano almeno
+  20 giorni di borsa (circa 1 mese) ai prossimi earnings**. Motivo: l'operazione deve avere il tempo di
+  svilupparsi (l'uscita a tempo è a 1 mese). Costo accettato: su ogni titolo si può entrare circa
+  2 mesi su 3; nel mese prima dei risultati si cercano segnali su altri titoli.
 
 ## 2. Setup
 - Pullback sano: ritracciamento tra il 30% e il 60% (Fibonacci) della salita precedente.
