@@ -388,7 +388,23 @@ Ramo avanzato 4: Asset allocation ed ETF       overall: ████████
   Interrotto sulla Domanda 10 (non risposta): 100 operazioni in 1 anno, regole rispettate, aspettativa +0,1R,
   conto +8% vs SPY +15% -> il piano funziona? cosa concludi? (atteso: aspettativa positiva ma batte meno di
   SPY -> meglio spostare capitale sul core ETF / rivedere il piano; collegare al core-satellite).
-- PROSSIMO: riprendere dalla Domanda 10 (diario e revisione 3/5 -> 4/5, ancora 2-3 domande), poi VALUTAZIONE
+- Sessione 16 (2026-12-11, da telefono): D10 +0,1R ma conto +8% vs SPY +15% -> "non funziona, non batte SPY"
+  (precisato: guadagna ma non vale l'alternativa). Scelte: analizzare il diario e cambiare regole + più capitale
+  sul core ETF (ok). SPY laterale -0,3R -> "riduco il rischio" (sbagliato: aspettativa negativa = non entrare).
+  6 trade regole ok -2R, 4 stop spostati -5R -> correggi il comportamento (ok). Diario e revisione -> 4/5.
+- VALUTAZIONE RAMO 1 (2026-12-11): 3,5/5 -> NON ancora chiusa. V1 stop 46, 25 azioni ✓ | V2 a 58 metà + breakeven,
+  resto sotto EMA20 (dopo richiamo) ✓ | V3 quarto semiconduttore con 3 già all'1%: "dipende, misuriamo la size"
+  ✗ (non ricordava i tetti 3% settore / 6% totale) | V4 mese +4% vs SPY +6%: non cambia, aspetta ✓ | V5 conto
+  20.000 -> 17.800 (-11%): "ricontrollo il diario" ½ (non ricordava il freno -10% rischio dimezzato).
+  Rimedio: 2 domande di ripasso sulle regole numeriche (tetti, freno drawdown); R1 posta: 4 posizioni all'1%
+  in settori diversi + bancario nuovo -> può entrare? (atteso: sì, totale 5%, settore 1%).
+  R1 bancario nuovo con 4 posizioni all'1% -> "sì posso" ✓. R2 10.000 -> 8.400 (-16%) -> "ci fermiamo,
+  revisioniamo e rischio 0,5" (quasi: a -15% stop + paper trading, lo 0,5% è la fascia -10/-15; % non detta).
+- Ramo 1 "Piano di trading" CHIUSO (valutazione 3,5/5 + ripasso regole numeriche superato).
+  Ripasso leggero futuro: tetti 3%/6% e freno drawdown -10%/-15%.
+- RAMO 5 "Opzioni" iniziato: diagnostica O1 posta ("cos'è una call, con parole tue"), NON ancora risposta.
+- >>> PROSSIMO: ripartire dalla O1 (diagnostica ramo 5 Opzioni), poi ramo 6 "Macro".
+- PROSSIMO (vecchio): riprendere dalla Domanda 10 (diario e revisione 3/5 -> 4/5, ancora 2-3 domande), poi VALUTAZIONE
   RAMO 1 (5 domande; gli ho detto così), poi ramo 5 "Opzioni", poi 6 "Macro". Ramo 4 "Asset allocation ed ETF" COMPLETATO (valutazione 5/5).
   Stile: domande nette, spiegazioni brevi, niente conti lunghi (calcoli semplici a mente).
 - (storico) ramo 3 "Bilancio completo" (conto economico, stato patrimoniale, flussi di cassa, debito,
