@@ -1,6 +1,6 @@
 # Stato tutor — Trading azionario
 
-Ultimo aggiornamento: 2026-12-10 (sessione 12)
+Ultimo aggiornamento: 2026-12-11 (sessione 13)
 
 ## Mappa competenze
 
@@ -280,13 +280,13 @@ Ramo avanzato 2: Statistiche del trader        overall: ████████
 ## Ramo avanzato 3: Bilancio completo (iniziato sessione 12)
 
 ```
-Ramo avanzato 3: Bilancio completo             overall: ████░░░░░░ 44%
+Ramo avanzato 3: Bilancio completo             overall: ████████░░ 80%
 --------------------------------------------------------------------
-1. Conto economico e margini   [██████░░░░]  3/5
-2. Stato patrimoniale          [██████░░░░]  3/5
-3. Flussi di cassa             [██░░░░░░░░]  1/5
-4. Utile vs cassa              [████░░░░░░]  2/5
-5. Debito e solidità           [████░░░░░░]  2/5
+1. Conto economico e margini   [████████░░]  4/5
+2. Stato patrimoniale          [████████░░]  4/5
+3. Flussi di cassa             [████████░░]  4/5
+4. Utile vs cassa              [████████░░]  4/5
+5. Debito e solidità           [████████░░]  4/5
 --------------------------------------------------------------------
 ```
 - Sessione 12: ripasso a sorpresa uscite: chiusura sotto EMA20 -> "vendo tutto e basta" (ok da solo:
@@ -306,9 +306,37 @@ Ramo avanzato 3: Bilancio completo             overall: ████░░░░
   "ha segnato 5 nei costi, ma ne ha pagati 50 subito" (ok). Introdotto il nome capex.
   Utile vs cassa -> 2/5 (ritestare con un caso nuovo).
 
-- PROSSIMO: ramo 3, gradino 3 "Flussi di cassa". Domanda in sospeso: classificare in operativo /
-  investimenti / finanziamento: incassi clienti, fabbrica 50, prestito 20, dividendi. Poi free cash flow,
-  ritest utile vs cassa con caso nuovo, poi debito e solidità.
+- Sessione 13 (2026-12-11): STILE chiesto: solo domande nette, spiegazioni e correzioni brevi.
+  Flussi di cassa: clienti=operativo, fabbrica=investimenti, prestito=finanziamento (ok); dividendi="operativo"
+  -> con una domanda: finanziamento (ok). Non sapeva "capex". FCF: ha chiesto di essere guidato "come uno
+  studente" -> spiegato (operativo - capex, finanziamento fuori) -> 30-20 = 10 (ok). FCF 2 e dividendi 10:
+  gli 8 arrivano da finanziamenti, non sostenibile (ok da solo). Flussi di cassa -> 3/5.
+  Utile vs cassa: vendite 100 incassate l'anno dopo, costi 80 pagati -> utile 20, cassa -80 (ok, ha detto
+  "perdita" di cassa: precisato). Utili in crescita + operativo negativo 3 anni -> "qualche cliente non paga"
+  (ok: crediti, utili di carta). Utile vs cassa -> 3/5.
+  Debito: debito netto 90-30 = 60 (ok, "cassa in passivo": precisato, va a zero). FCF 15 -> 4 anni (ok; regola
+  indicativa <3 leggero, >4-5 pesa). Copertura interessi: 20/10, calo 50% -> 0 (ok); 20/2 = 10 volte (ok).
+  Debito e solidità -> 3/5.
+  Ammortamento 12/4 = 3 (ok); valore dopo 2 anni: "non lo so" -> con un passo 9, 6, 3 (ok).
+  Ripasso SP: attivo 200 / debiti 120, ripaga 30 con cassa -> "PN 80 diventa 50" (errore) -> analogia casa:
+  "sulla carta no, ma ho 30k in meno da sfruttare" (liquidità: giusto) -> 170/90/80 (ok). SP resta 3/5.
+  Ha chiesto di rispiegare perché attivo 170 (la cassa è nell'attivo) -> spiegato.
+  Margine: ricavi 100, costi op. 70, amm. 10 -> 20, 20% (ok da solo) -> Conto economico 4/5.
+  FCF (stessa azienda, capex 25): ha chiesto le voci, poi "30" (solo operativo) -> "togli il capex" -> 5 (ok).
+  Utile 20 vs FCF 5, differenza 15 = "ammortamento meno capex" (ok, segno a parte) -> Utile vs cassa 4/5.
+  SP: emissione nuove azioni 20 -> "120/80/40" (le contava come debito: "vanno restituiti, e i dividendi")
+  -> spiegato: soci non rimborsati, dividendi facoltativi -> 120/60/60 (ok). SP resta 3/5: ritestare.
+  Diluizione: 1/10 -> 1/15 (ok, % data da me 6,7%); EPS 30 mln: 3 -> 2 (ok); P/E con prezzo 30 "sale" (ok, 10->15).
+  Debito netto 100 / FCF 10 -> "pesante, 10 anni" (ok da solo) -> Debito 4/5.
+  Ripasso flussi: stipendi operativo, vendita controllata investimenti, buyback "rapporti coi soci" (ok) -> 4/5.
+  SP: attivo 80 debiti 50, utile 10 trattenuto -> 90/50/40 (ok da solo) -> SP 4/5. Ramo 3 tutto a 4/5.
+  Iniziata valutazione ramo 3.
+- VALUTAZIONE RAMO 3 (2026-12-11): 5/5 -> SUPERATA. 1 attivo 150 debiti 100, dividendi 20 -> 130/100/30 ✓ |
+  2 ricavi 60, costi 30, macchinario 40/5 anni -> utile 22, FCF -10 ✓ (FCF dato solo dopo richiamo) |
+  3 copertura 2 vs 10, B più solida ✓ | 4 utile 40, operativo -10, crediti +50 -> clienti non pagano, rischio
+  liquidità ✓ (aggiunto da me: utili di carta) | 5 emissione 10->20 mln azioni: EPS 2->1, P/E 20->40 ✓.
+  Punto debole: nelle domande in due parti si ferma alla prima.
+- PROSSIMO: ramo 4 "Asset allocation / ETF". Ramo 3 "Bilancio completo" COMPLETATO (valutazione 5/5).
 - (storico) ramo 3 "Bilancio completo" (conto economico, stato patrimoniale, flussi di cassa, debito,
   cash flow vs utile). Ripassi a sorpresa: uscite del piano (rete EMA20), aspettativa per operazione (non il totale).
   Ramo 2 "Statistiche del trader" COMPLETATO (valutazione 4,5/5).
