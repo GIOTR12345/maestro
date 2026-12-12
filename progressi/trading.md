@@ -469,7 +469,7 @@ Ramo avanzato 5: Opzioni                       overall: ████████
 Ramo avanzato 6: Macro                          overall: ████░░░░░░ 40%
 --------------------------------------------------------------------
 1. Tassi e banche centrali             [████████░░]  4/5
-2. Inflazione                          [████░░░░░░]  2/5
+2. Inflazione                          [████████░░]  4/5
 3. Ciclo economico (PIL, lavoro)       [████░░░░░░]  2/5
 4. Tassi e valutazioni delle azioni    [██░░░░░░░░]  1/5
 5. Dati macro e reazione del mercato   [██████░░░░]  3/5
@@ -490,4 +490,9 @@ Ramo avanzato 6: Macro                          overall: ████░░░�
   prima "le aziende alzano i prezzi" (no) -> con domanda guida: Fed alza i tassi (ok; ha detto "prezzi" per
   "tassi") -> good news is bad news. Disoccupazione su + inflazione 2,2% -> azioni su "la Fed ha abbassato"
   (ok; precisato: il mercato ANTICIPA il taglio). Punto 1 -> 4/5.
-- >>> PROSSIMO: punto 2 inflazione (domanda vs costi: petrolio/guerra, quando i tassi funzionano).
+- Punto 2: domanda (A) vs costi/petrolio (B): tassi funzionano in A, in B "economia a rotoli, va agevolata"
+  (ok da solo; nomi dati da me). Stagflazione: nome ok, dilemma ok (alza -> recessione, taglia -> più
+  inflazione); errore: "se alza, i prezzi aumentano" -> corretto. Esempio Volcker anni '70-'80.
+  Pricing power: bibita famosa vs bulloni generici -> E "come McDonald's, ci vanno per abitudine" (ok).
+  Punto 2 -> 4/5.
+- >>> PROSSIMO: punto 3 ciclo (ciclici vs difensivi, disoccupazione, indicatori anticipatori).
