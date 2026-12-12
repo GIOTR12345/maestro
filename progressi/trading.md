@@ -470,8 +470,8 @@ Ramo avanzato 6: Macro                          overall: ████░░░�
 --------------------------------------------------------------------
 1. Tassi e banche centrali             [████████░░]  4/5
 2. Inflazione                          [████████░░]  4/5
-3. Ciclo economico (PIL, lavoro)       [████░░░░░░]  2/5
-4. Tassi e valutazioni delle azioni    [██░░░░░░░░]  1/5
+3. Ciclo economico (PIL, lavoro)       [████████░░]  4/5
+4. Tassi e valutazioni delle azioni    [██████░░░░]  3/5
 5. Dati macro e reazione del mercato   [██████░░░░]  3/5
 --------------------------------------------------------------------
 ```
@@ -495,4 +495,13 @@ Ramo avanzato 6: Macro                          overall: ████░░░�
   inflazione); errore: "se alza, i prezzi aumentano" -> corretto. Esempio Volcker anni '70-'80.
   Pricing power: bibita famosa vs bulloni generici -> E "come McDonald's, ci vanno per abitudine" (ok).
   Punto 2 -> 4/5.
-- >>> PROSSIMO: punto 3 ciclo (ciclici vs difensivi, disoccupazione, indicatori anticipatori).
+- Punto 3: recessione, auto/dentifrici/aerei/bollette -> ciclici vs difensivi tutto ok da solo (nomi da me,
+  + rotazione settoriale). Minimo della Borsa: a) prima della fine recessione, motivo "si muove sulle
+  aspettative" (ok). Detto: disoccupazione = dato in ritardo. Punto 3 -> 4/5.
+- Punto 4: utile 5 su prezzo 100 = rende 5%; Treasury 5% -> vendono, prezzo giù (ok). Ha detto che gli USA
+  sono andati in default 6-7 volte e l'Italia mai: CORRETTO (USA mai default vero, solo 1933 clausola oro e
+  ritardo tecnico 1979; Italia sospese debito estero in WWII). Prezzo 50 -> P/E 10 (ok; % 10% saltata, data da
+  me). Regola: tassi su -> P/E giù. Tassi giù -> P/E su (ok); A vs B -> A "aspettative più alte" (motivo vago,
+  rispiegato: utili lontani pesano di più). Punto 4 -> 3/5.
+- >>> PROSSIMO: lo studente ha una domanda sul "macro di oggi"; poi ritest punto 4 (motivo A vs B senza aiuto),
+  poi punto 5 (dati: CPI, payroll, FOMC, attese vs dato), poi valutazione ramo 6.
