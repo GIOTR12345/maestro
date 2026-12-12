@@ -1,6 +1,6 @@
 # Stato tutor — Trading azionario
 
-Ultimo aggiornamento: 2026-12-11 (sessione 15, ramo 1: filtri a 4/5, in corso diario e revisione)
+Ultimo aggiornamento: 2026-12-12 (sessione 18, ramo 6 Macro in corso: punto 5 iniziato; vedi fondo file)
 
 ## Mappa competenze
 
@@ -503,5 +503,16 @@ Ramo avanzato 6: Macro                          overall: ████░░░�
   ritardo tecnico 1979; Italia sospese debito estero in WWII). Prezzo 50 -> P/E 10 (ok; % 10% saltata, data da
   me). Regola: tassi su -> P/E giù. Tassi giù -> P/E su (ok); A vs B -> A "aspettative più alte" (motivo vago,
   rispiegato: utili lontani pesano di più). Punto 4 -> 3/5.
-- >>> PROSSIMO: lo studente ha una domanda sul "macro di oggi"; poi ritest punto 4 (motivo A vs B senza aiuto),
-  poi punto 5 (dati: CPI, payroll, FOMC, attese vs dato), poi valutazione ramo 6.
+- Sua domanda "macro di oggi" (grafico S&P 500 da Investing, 12/12/2026): dice che a ottobre Fed e BCE hanno
+  alzato i tassi dei titoli di Stato verso il 5% (Italia ~5,25%) e indici ai "nuovi minimi" -> deduce
+  "presto risale, nuovi massimi nel 2027". Corretto: S&P ~7.066 vs max ~7.800 = -9/10% (correzione, non
+  bear, non nuovi minimi; minimo ~6.900); la "Chius. 5.588" in alto era il valore del 17/07/2024 dove c'era
+  il mirino; BC fissano i tassi ufficiali, i rendimenti li fa il mercato; notizie NON verificate (né confermate
+  né smentite). Logica errata: tassi su = causa della discesa, non segnale di fine. Richiamato il suo filtro
+  SPY in uptrend (domanda non risposta). "Quale notizia farebbe ripartire l'indice?" -> "inflazione in calo"
+  (ok) + aggiunto da me: atterraggio morbido vs calo da recessione.
+- Punto 5 iniziato: presentati CPI, payroll, FOMC. DOMANDA APERTA (non risposta): CPI scende da 3,2% a 2,9%
+  ma il mercato scende -> cosa si aspettavano gli analisti? (atteso: dato atteso più basso, es. 2,7%).
+- >>> PROSSIMO (alla ripresa): ripetere la domanda aperta sul CPI, poi 2-3 domande sul punto 5 (payroll forte
+  = good news bad news, FOMC: conta il messaggio sul futuro), ritest punto 4 (motivo A vs B senza aiuto),
+  poi VALUTAZIONE RAMO 6 (5 domande, valutare solo ciò che è chiesto).
