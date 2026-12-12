@@ -471,8 +471,8 @@ Ramo avanzato 6: Macro                          overall: ████░░░�
 1. Tassi e banche centrali             [████████░░]  4/5
 2. Inflazione                          [████████░░]  4/5
 3. Ciclo economico (PIL, lavoro)       [████████░░]  4/5
-4. Tassi e valutazioni delle azioni    [██████░░░░]  3/5
-5. Dati macro e reazione del mercato   [██████░░░░]  3/5
+4. Tassi e valutazioni delle azioni    [████████░░]  4/5
+5. Dati macro e reazione del mercato   [████████░░]  4/5
 --------------------------------------------------------------------
 ```
 - Diagnostica (sessione 18): D1 Fed alza tassi -> azioni giù "meno prestiti, più onerosi" (ok, un canale;
@@ -513,6 +513,9 @@ Ramo avanzato 6: Macro                          overall: ████░░░�
   (ok) + aggiunto da me: atterraggio morbido vs calo da recessione.
 - Punto 5 iniziato: presentati CPI, payroll, FOMC. DOMANDA APERTA (non risposta): CPI scende da 3,2% a 2,9%
   ma il mercato scende -> cosa si aspettavano gli analisti? (atteso: dato atteso più basso, es. 2,7%).
-- >>> PROSSIMO (alla ripresa): ripetere la domanda aperta sul CPI, poi 2-3 domande sul punto 5 (payroll forte
-  = good news bad news, FOMC: conta il messaggio sul futuro), ritest punto 4 (motivo A vs B senza aiuto),
-  poi VALUTAZIONE RAMO 6 (5 domande, valutare solo ciò che è chiesto).
+- Ripresa (stessa giornata): CPI 3,2->2,9 ma mercato giù -> "si aspettavano che scendesse di più" (ok).
+  FOMC taglia come atteso ma "niente altri tagli" -> "la borsa guarda il futuro" (ok; già prezzato, forward
+  guidance) -> Punto 5 4/5. Biotech G (utili tra 15 anni) vs banca H, tassi 2->6% -> G giù, "vende per il 6%"
+  (ok, utili lontani completato da me) + da solo: banche guadagnano coi tassi alti. Prezzo 80 / utile 4 ->
+  5%, P/E 20, Treasury 6% conviene, prezzo deve scendere (tutto ok senza aiuto) -> Punto 4 4/5.
+- Ramo 6 tutto a 4/5 -> VALUTAZIONE RAMO 6 iniziata (5 domande, una per punto, una alla volta).
