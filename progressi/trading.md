@@ -527,5 +527,14 @@ Ramo avanzato 6: Macro                          overall: ███████�
   inflazione non al 2%" ½ (manca Fed -> tassi alti più a lungo).
   Punti deboli residui: motivo "utili lontani scontati" lo dice solo se sollecitato; legare dati -> Fed -> tassi.
 - Ramo 6 "Macro" COMPLETATO (valutazione 4,5/5). TUTTI I RAMI PREVISTI COMPLETATI.
-- >>> PROSSIMO: nessun ramo previsto. Proposto: paper trading / size minime con piano + diario + calendario
-  macro (CPI, payroll, FOMC). Eventuali ripassi: nomi bias, tetti 3%/6%, freno drawdown -10/-15%.
+- TEORIA FINITA. Quadro visivo: progressi/quadro-corso.html.
+
+## FASE PRATICA (decisa 2026-12-12, confermata dallo studente: d'ora in poi SOLO pratica e ripassi)
+1. Ripasso punti deboli (tetti 3%/6% + freno drawdown -10/-15%, nomi bias, catena dato -> Fed -> tassi -> azioni).
+2. Simulazione: lui manda screenshot di un titolo -> checklist del piano (filtri SPY/settore, ingresso,
+   stop minimo - 1 ATR, size 1%, uscite +2R/EMA20/1 mese, earnings, calendario macro) -> se passa, paper
+   trade registrato in piano/diario.md.
+3. Revisione dei paper trade aperti a ogni sessione (regole rispettate?).
+- >>> PROSSIMO: R1 posta ma NON risposta (rinviata): conto 20.000, 2 semiconduttori all'1% + 3 altri settori
+  all'1%, terzo semiconduttore -> può entrare? (atteso: sì, settore 3% e totale 6% = proprio al tetto;
+  dopo non entra più nulla). Poi R2 nomi bias, R3 catena macro, poi prima simulazione.
