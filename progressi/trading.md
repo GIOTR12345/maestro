@@ -468,7 +468,7 @@ Ramo avanzato 5: Opzioni                       overall: ████████
 ```
 Ramo avanzato 6: Macro                          overall: ████░░░░░░ 40%
 --------------------------------------------------------------------
-1. Tassi e banche centrali             [████░░░░░░]  2/5
+1. Tassi e banche centrali             [████████░░]  4/5
 2. Inflazione                          [████░░░░░░]  2/5
 3. Ciclo economico (PIL, lavoro)       [████░░░░░░]  2/5
 4. Tassi e valutazioni delle azioni    [██░░░░░░░░]  1/5
@@ -483,4 +483,11 @@ Ramo avanzato 6: Macro                          overall: ████░░░�
   (utili stabili), tassi su -> A ok ma motivo "non stabile" (motivo vero: utili lontani scontati di più /
   costo opportunità titolo di Stato 5%; spiegato). D5 CPI 3% vs attese 3,5% -> sale "per l'aspettativa" (ok).
 - Ordine: 1 tassi -> 2 inflazione -> 3 ciclo (+ stagflazione) -> 4 tassi e valutazioni -> 5 dati.
-- >>> PROSSIMO: insegnamento punto 1 (fed funds, mutuo fisso vs variabile).
+- Punto 1: fed funds spiegato. Mutuo variabile C vs fisso D: ok ("D resta al 2%": precisato, paga il SUO
+  tasso fisso). Paese tutto variabile vs tutto fisso -> rallenta prima il variabile (ok) -> ritardo 1-2 anni.
+  Quando taglia la Fed: "quando l'economia va bene" (SBAGLIATO: taglia quando rallenta / inflazione ~2%);
+  taglio d'emergenza = "mossa disperata" (ok, 2001/2008/2020). Lavoro fortissimo + inflazione 4%, azioni giù:
+  prima "le aziende alzano i prezzi" (no) -> con domanda guida: Fed alza i tassi (ok; ha detto "prezzi" per
+  "tassi") -> good news is bad news. Disoccupazione su + inflazione 2,2% -> azioni su "la Fed ha abbassato"
+  (ok; precisato: il mercato ANTICIPA il taglio). Punto 1 -> 4/5.
+- >>> PROSSIMO: punto 2 inflazione (domanda vs costi: petrolio/guerra, quando i tassi funzionano).
