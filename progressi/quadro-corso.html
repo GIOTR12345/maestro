@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quadro del corso di trading</title>
+<meta name="claude:search" content="Riepilogo visivo di un percorso di studio sul trading azionario: corso base e sei rami avanzati, con argomenti trattati e voto della valutazione finale di ciascun modulo. Una tavola scura con barre dei voti, schede per modulo e una fascia con i punti da ripassare e il passo successivo. Simile a una pagella o a una mappa delle competenze.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300;400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0a2540;--bg2:#0f2f50;--line:#1f4a73;--ink:#fff;--soft:#b9d4ea;--sky:#8fd3ff;--pink:#ff5c8a}
+:root[data-theme=light],:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 "Hanken Grotesk",system-ui,sans-serif;overflow-x:clip}
+.band{padding-block:clamp(28px,4vw,56px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+h1{font-weight:300;font-size:clamp(34px,5.2vw,52px);line-height:1.05;margin:0 0 14px}
+h2{font-weight:600;font-size:22px;margin:0 0 18px}
+p{margin:0}
+.lead{color:var(--soft);max-width:62ch}
+.top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:clamp(24px,4vw,56px);align-items:center}
+.big{display:flex;gap:28px;flex-wrap:wrap;margin-top:26px}
+.big b{display:block;font-weight:300;font-size:clamp(40px,6vw,64px);line-height:1;color:var(--sky)}
+.big span{color:var(--soft);font-size:14px}
+.bars{display:grid;gap:12px}
+.bar{display:grid;grid-template-columns:9.5em minmax(0,1fr) 5.5em;gap:12px;align-items:center;font-size:15px}
+.bar i{display:block;height:18px;border-radius:3px;background:var(--sky)}
+.bar .t{background:var(--bg2);border-radius:3px}
+.bar em{font-style:normal;font-weight:600;text-align:right}
+.bar.low i{background:var(--pink)}
+.mid{background:var(--bg2);border-block:1px solid var(--line)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:16px}
+.card{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:20px}
+.card header{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin-bottom:12px}
+.card h3{margin:0;font-size:19px;font-weight:600}
+.card .v{font-weight:700;color:var(--sky);white-space:nowrap}
+.card .v.low{color:var(--pink)}
+ul{margin:0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:6px}
+li{font-size:14px;padding:4px 10px;border-radius:99px;background:var(--bg2);color:var(--soft)}
+.note{font-size:13px;color:var(--soft);margin-top:12px}
+.foot{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px)}
+.foot ol{margin:0;padding-left:1.2em;display:grid;gap:8px}
+.foot ol li{background:none;padding:0;border-radius:0;color:var(--ink);font-size:16px}
+.acc{color:var(--pink);font-weight:600}
+@media(max-width:760px){.top,.foot{grid-template-columns:minmax(0,1fr)}.bar{grid-template-columns:7.5em minmax(0,1fr) 4.8em;font-size:14px}}
+</style>
+</head>
+<body>
+<section class="band">
+  <div class="wrap top">
+    <div>
+      <h1>Corso di trading completato: 7 moduli su 7</h1>
+      <p class="lead">Corso base più sei rami avanzati. Ogni argomento è arrivato a 4/5, cioè sai applicarlo da solo su casi nuovi.</p>
+      <div class="big">
+        <div><b>37</b><span>argomenti a 4/5</span></div>
+        <div><b>18</b><span>sessioni</span></div>
+        <div><b>91%</b><span>media delle valutazioni</span></div>
+      </div>
+    </div>
+    <div class="bars" id="bars"></div>
+  </div>
+</section>
+
+<section class="band mid">
+  <div class="wrap">
+    <h2>Cosa hai studiato, modulo per modulo</h2>
+    <div class="grid" id="cards"></div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap foot">
+    <div>
+      <h2>Da ripassare</h2>
+      <ol>
+        <li><span class="acc">Tetti del piano</span>: 3% per settore e 6% in totale; freno drawdown a −10% e −15%.</li>
+        <li><span class="acc">Nomi dei bias</span>: effetto disposizione, ancoraggio.</li>
+        <li><span class="acc">Catena macro completa</span>: dato → Fed → tassi → azioni.</li>
+      </ol>
+    </div>
+    <div>
+      <h2>Prossimo passo</h2>
+      <p class="lead">Qualche mese di paper trading o di size minime con il tuo piano. Segna ogni operazione nel diario e guarda il calendario macro (CPI, payroll, Fed) prima di entrare. Nessun corso garantisce profitti: ora contano i numeri del tuo diario.</p>
+    </div>
+  </div>
+</section>
+
+<script>
+{
+const M=[
+ {n:"Corso base",s:"9,5/10",p:95,t:["Bid/ask e spread","Tipi di ordine","Costi e tasse","Size e stop","Rischio e diversificazione","Analisi fondamentale","Analisi tecnica","Mentalità e bias"]},
+ {n:"Piano di trading",s:"3,5/5",p:70,low:1,t:["Regole di ingresso","Regole di uscita","Rischio per operazione","Filtri ed eventi","Diario e revisione"],x:"Chiuso dopo il ripasso delle regole numeriche."},
+ {n:"Statistiche del trader",s:"4,5/5",p:90,t:["Win rate e R medio","Aspettativa","Drawdown e recupero","Statistiche dal diario"]},
+ {n:"Bilancio completo",s:"5/5",p:100,t:["Conto economico","Stato patrimoniale","Flussi di cassa","Utile vs cassa","Debito e solidità"]},
+ {n:"Asset allocation ed ETF",s:"5/5",p:100,t:["Come funziona un ETF","Tipi di ETF","Asset allocation","Ribilanciamento","Costi e tasse"]},
+ {n:"Opzioni",s:"4,5/5",p:90,t:["Call e put","Strike, scadenza, premio","Guadagno a scadenza","Valore temporale e volatilità","Copertura e vendita"]},
+ {n:"Macro",s:"4,5/5",p:90,t:["Tassi e banche centrali","Inflazione","Ciclo economico","Tassi e valutazioni","Dati macro e attese"]}
+];
+document.getElementById('bars').innerHTML=M.map(m=>`<div class="bar${m.low?' low':''}"><span>${m.n}</span><div class="t"><i style="width:${m.p}%"></i></div><em>${m.s}</em></div>`).join('');
+document.getElementById('cards').innerHTML=M.map(m=>`<article class="card"><header><h3>${m.n}</h3><span class="v${m.low?' low':''}">${m.s}</span></header><ul>${m.t.map(x=>`<li>${x}</li>`).join('')}</ul>${m.x?`<p class="note">${m.x}</p>`:''}</article>`).join('');
+}
+</script>
+</body>
+</html>
