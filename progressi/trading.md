@@ -1,6 +1,6 @@
 # Stato tutor — Trading azionario
 
-Ultimo aggiornamento: 2026-12-12 (sessione 18, ramo 6 Macro in corso: punto 5 iniziato; vedi fondo file)
+Ultimo aggiornamento: 2026-12-12 (sessione 18: ramo 6 Macro COMPLETATO 4,5/5; tutto il programma completato)
 
 ## Mappa competenze
 
@@ -466,7 +466,7 @@ Ramo avanzato 5: Opzioni                       overall: ████████
 ## Ramo avanzato 6: Macro (iniziato 2026-12-12, sessione 18)
 
 ```
-Ramo avanzato 6: Macro                          overall: ████░░░░░░ 40%
+Ramo avanzato 6: Macro                          overall: ████████░░ 80%   COMPLETATO
 --------------------------------------------------------------------
 1. Tassi e banche centrali             [████████░░]  4/5
 2. Inflazione                          [████████░░]  4/5
@@ -519,3 +519,13 @@ Ramo avanzato 6: Macro                          overall: ████░░░�
   (ok, utili lontani completato da me) + da solo: banche guadagnano coi tassi alti. Prezzo 80 / utile 4 ->
   5%, P/E 20, Treasury 6% conviene, prezzo deve scendere (tutto ok senza aiuto) -> Punto 4 4/5.
 - Ramo 6 tutto a 4/5 -> VALUTAZIONE RAMO 6 iniziata (5 domande, una per punto, una alla volta).
+- VALUTAZIONE RAMO 6 (2026-12-12): 4,5/5 -> SUPERATA. V1 mutui variabili, spesa giù e più in fretta ✓ |
+  V2 gas triplica: "stagflazione" (tipo = da costi, ricordato senza togliere punti), alzare "ucciderebbe
+  l'economia" ✓ | V3 lusso/viaggi ciclico -> difensivi (dentifrici) ✓ | V4 tassi giù, L (P/E 60) vs M:
+  L "aspettative più alte, futuro roseo" -> dato ½, ha precisato "niente competizione dai titoli di Stato"
+  -> punto dato ✓ (consiglio: scriverlo subito) | V5 payroll 300k vs 150k + inflazione 3,5%: "dato passato,
+  inflazione non al 2%" ½ (manca Fed -> tassi alti più a lungo).
+  Punti deboli residui: motivo "utili lontani scontati" lo dice solo se sollecitato; legare dati -> Fed -> tassi.
+- Ramo 6 "Macro" COMPLETATO (valutazione 4,5/5). TUTTI I RAMI PREVISTI COMPLETATI.
+- >>> PROSSIMO: nessun ramo previsto. Proposto: paper trading / size minime con piano + diario + calendario
+  macro (CPI, payroll, FOMC). Eventuali ripassi: nomi bias, tetti 3%/6%, freno drawdown -10/-15%.
