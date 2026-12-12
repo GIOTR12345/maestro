@@ -462,3 +462,25 @@ Ramo avanzato 5: Opzioni                       overall: ████████
 - Gli ho spiegato: 5/5 = casi limite + saperlo insegnare; nessun corso garantisce profitti; dopo la teoria
   paper trading / size minime con diario per qualche mese.
 - Ripasso leggero: nomi dei bias (effetto disposizione, ancoraggio); ETF = redditi di capitale (non compensabili).
+
+## Ramo avanzato 6: Macro (iniziato 2026-12-12, sessione 18)
+
+```
+Ramo avanzato 6: Macro                          overall: ████░░░░░░ 40%
+--------------------------------------------------------------------
+1. Tassi e banche centrali             [████░░░░░░]  2/5
+2. Inflazione                          [████░░░░░░]  2/5
+3. Ciclo economico (PIL, lavoro)       [████░░░░░░]  2/5
+4. Tassi e valutazioni delle azioni    [██░░░░░░░░]  1/5
+5. Dati macro e reazione del mercato   [██████░░░░]  3/5
+--------------------------------------------------------------------
+```
+- Diagnostica (sessione 18): D1 Fed alza tassi -> azioni giù "meno prestiti, più onerosi" (ok, un canale;
+  detto da me il secondo: titoli di Stato più attraenti). D2 inflazione = perdita potere d'acquisto, esempio
+  pane 100->90 kg (ok); perché la Fed alza: "per contenerla" senza meccanismo (spiegato: meno spesa -> prezzi
+  frenano). D3 PIL giù 2 trimestri: meccanismo ok (meno produzione, tagli, licenziamenti), NON sapeva il nome
+  "recessione". Dice di conoscere la stagflazione (da riprendere dopo i punti 2-3). D4 A (utili lontani) vs B
+  (utili stabili), tassi su -> A ok ma motivo "non stabile" (motivo vero: utili lontani scontati di più /
+  costo opportunità titolo di Stato 5%; spiegato). D5 CPI 3% vs attese 3,5% -> sale "per l'aspettativa" (ok).
+- Ordine: 1 tassi -> 2 inflazione -> 3 ciclo (+ stagflazione) -> 4 tassi e valutazioni -> 5 dati.
+- >>> PROSSIMO: insegnamento punto 1 (fed funds, mutuo fisso vs variabile).
